@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة النخبة الطبية — نموذج موقع تعريفي | Etlaweb</title>
+<meta name="description" content="نموذج موقع تعريفي لعيادة طبية: تخصصات، أطباء، مواعيد عمل، ونموذج حجز شكلي. نموذج تجريبي للعرض فقط من Etlaweb.">
+<meta name="theme-color" content="#0A1D37">
+<meta property="og:title" content="عيادة النخبة الطبية — نموذج موقع تعريفي">
+<meta property="og:description" content="نموذج تجريبي لموقع عيادة من Etlaweb: تصميم احترافي، صفحة واحدة، متوافق مع الموبايل.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1D37'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%23C9A227' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0A1D37; --navy-2:#0F2A4A; --navy-3:#08162A;
+  --gold:#C9A227; --gold-l:#E6CE74; --gold-d:#A5811A;
+  --ink:#12233B; --muted:#5D6E85; --line:#E5E9F0; --bg:#F6F8FB; --card:#ffffff;
+  --shadow:0 18px 40px -24px rgba(10,29,55,.35);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:-.2px}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;font-family:inherit;font-weight:700;font-size:15px;padding:13px 24px;border-radius:12px;transition:transform .18s ease, box-shadow .18s ease, background .18s ease}
+.btn:active{transform:translateY(1px)}
+.btn-gold{background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#221a02;box-shadow:0 12px 24px -14px rgba(201,162,39,.9)}
+.btn-gold:hover{box-shadow:0 16px 28px -12px rgba(201,162,39,.95)}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.09)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-2)}
+
+/* demo strip */
+.demo-strip{background:var(--navy-3);color:#D9C07A;font-size:12.5px;letter-spacing:.2px}
+.demo-strip .wrap{display:flex;gap:10px;align-items:center;justify-content:center;min-height:38px;text-align:center;flex-wrap:wrap}
+.demo-strip b{color:#fff;font-weight:700}
+.demo-strip .tag{background:rgba(201,162,39,.16);border:1px solid rgba(201,162,39,.45);color:var(--gold-l);padding:2px 9px;border-radius:999px;font-weight:700;font-size:11.5px}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:14px;min-height:74px}
+.logo{display:flex;align-items:center;gap:11px;flex:1}
+.logo .mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(160deg,var(--navy-2),var(--navy));display:grid;place-items:center;box-shadow:var(--shadow)}
+.logo .mark svg{width:22px;height:22px}
+.logo .name{font-weight:900;font-size:17px;letter-spacing:-.3px}
+.logo .sub{font-size:11.5px;color:var(--muted);line-height:1.2}
+nav.main{display:flex;gap:26px;font-size:14.5px;font-weight:600;color:#2C3E57}
+nav.main a{position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;right:0;bottom:0;height:2px;width:0;background:var(--gold);transition:width .2s}
+nav.main a:hover::after{width:100%}
+.head-cta{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;background:var(--navy);color:#fff;border:0;border-radius:10px;width:44px;height:44px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(1100px 480px at 88% -10%, rgba(201,162,39,.20), transparent 60%),
+  radial-gradient(900px 520px at 8% 110%, rgba(15,42,74,.9), transparent 55%),
+  linear-gradient(160deg,#0A1D37 0%,#0C2342 55%,#08172C 100%);
+  color:#fff;padding:74px 0 88px}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.055) 1px, transparent 1px);background-size:26px 26px;opacity:.55;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.08);border:1px solid rgba(201,162,39,.4);color:var(--gold-l);font-size:13px;font-weight:700;padding:7px 15px;border-radius:999px}
+.hero h1{font-size:clamp(30px,4.2vw,49px);font-weight:900;margin:20px 0 16px;line-height:1.28}
+.hero h1 span{color:var(--gold-l)}
+.hero p.lead{color:#C3D0E2;font-size:16.5px;max-width:52ch}
+.hero-actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;max-width:520px}
+.hero-stats .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px}
+.hero-stats b{display:block;font-size:22px;color:#fff;font-weight:900;line-height:1.2}
+.hero-stats span{font-size:12.5px;color:#A9BACF}
+
+/* appointment card */
+.appt{background:#fff;color:var(--ink);border-radius:22px;padding:26px;box-shadow:0 40px 70px -40px rgba(0,0,0,.65);position:relative}
+.appt h3{font-size:19px;margin-bottom:4px}
+.appt .hint{font-size:12.5px;color:var(--muted);margin-bottom:18px}
+.appt .field{margin-bottom:13px}
+.appt label{display:block;font-size:12.5px;font-weight:700;color:#37485F;margin-bottom:6px}
+.appt select,.appt input{width:100%;font-family:inherit;font-size:14px;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;background:#FBFCFE;color:var(--ink)}
+.appt select:focus,.appt input:focus{outline:0;border-color:var(--gold);background:#fff}
+.appt .row{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.appt .btn{width:100%;margin-top:6px}
+.appt .note{font-size:11.5px;color:var(--muted);text-align:center;margin-top:11px}
+.appt .badge{position:absolute;top:-14px;left:22px;background:var(--gold);color:#241c02;font-size:11.5px;font-weight:800;padding:5px 12px;border-radius:999px}
+
+/* sections */
+section{padding:78px 0}
+.sec-head{max-width:660px;margin:0 auto 42px;text-align:center}
+.sec-head .kicker{color:var(--gold-d);font-weight:800;font-size:13px;letter-spacing:1.4px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(24px,3vw,34px);margin:10px 0 12px}
+.sec-head p{color:var(--muted);font-size:15.5px}
+.bg-white{background:#fff}
+
+/* services */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;transition:transform .2s ease, box-shadow .2s ease, border-color .2s}
+.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#D8DEe8}
+.svc .ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(150deg,#F3F6FB,#E8EEF7);border:1px solid #DCE4EF;margin-bottom:16px}
+.svc .ico svg{width:26px;height:26px;stroke:var(--navy-2);fill:none;stroke-width:1.7}
+.svc h3{font-size:17.5px;margin-bottom:7px}
+.svc p{color:var(--muted);font-size:14px}
+.svc .more{display:inline-flex;align-items:center;gap:6px;margin-top:14px;color:var(--gold-d);font-weight:700;font-size:13px;background:none;border:0;cursor:pointer;font-family:inherit;padding:0}
+.svc .more svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* doctors */
+.doc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-align:center;padding:0 0 24px}
+.doc .top{height:112px;background:linear-gradient(150deg,var(--navy) 0%,var(--navy-2) 100%);position:relative}
+.doc .avatar{width:86px;height:86px;border-radius:50%;background:linear-gradient(160deg,var(--gold-l),var(--gold));color:#2a2103;display:grid;place-items:center;font-weight:900;font-size:27px;border:5px solid #fff;position:absolute;bottom:-43px;right:50%;transform:translateX(50%)}
+.doc h3{font-size:17px;margin:56px 0 3px}
+.doc .role{color:var(--gold-d);font-size:13px;font-weight:700}
+.doc p{color:var(--muted);font-size:13.5px;padding:10px 22px 0}
+
+/* features */
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feat{background:#fff;border-radius:14px;border:1px solid var(--line);padding:22px}
+.feat b{display:block;font-size:15.5px;margin:12px 0 6px}
+.feat span{font-size:13.5px;color:var(--muted)}
+.feat .dot{width:40px;height:40px;border-radius:11px;background:rgba(201,162,39,.13);display:grid;place-items:center}
+.feat .dot svg{width:20px;height:20px;stroke:var(--gold-d);fill:none;stroke-width:1.9}
+
+/* hours */
+.hours-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+.hours{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.hours table{width:100%;border-collapse:collapse;font-size:14.5px}
+.hours th{background:var(--navy);color:#fff;font-weight:700;font-size:13.5px;padding:14px 18px;text-align:right}
+.hours td{padding:13px 18px;border-bottom:1px solid var(--line);color:#2E405A}
+.hours tr:last-child td{border-bottom:0}
+.hours td:last-child{color:var(--navy);font-weight:700;white-space:nowrap}
+.hours .closed{color:#B23B3B !important}
+.badge-soft{display:inline-block;background:#EFF4FA;color:var(--navy-2);font-size:12px;font-weight:700;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+
+/* testimonials */
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.stars{color:var(--gold);letter-spacing:2px;font-size:15px;margin-bottom:10px}
+.quote p{font-size:14.5px;color:#33455F}
+.quote .who{display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;color:var(--muted)}
+.quote .who i{width:34px;height:34px;border-radius:50%;background:#EDF1F7;display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--navy-2);font-size:12.5px}
+
+/* cta band */
+.cta-band{background:linear-gradient(135deg,var(--navy) 0%,#123056 100%);color:#fff;border-radius:22px;padding:44px;display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta-band::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);background-size:22px 22px}
+.cta-band > *{position:relative}
+.cta-band h2{font-size:clamp(21px,2.6vw,29px);margin-bottom:8px}
+.cta-band p{color:#BFD0E4;font-size:14.5px}
+
+/* footer */
+footer.site{background:var(--navy-3);color:#A9BACF;padding:56px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:32px}
+footer.site h4{color:#fff;font-size:14.5px;margin-bottom:14px}
+footer.site a,footer.site li{font-size:13.5px;color:#A9BACF}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+footer.site a:hover{color:var(--gold-l)}
+.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.foot-logo .mark{width:38px;height:38px;border-radius:11px;background:rgba(201,162,39,.16);border:1px solid rgba(201,162,39,.4);display:grid;place-items:center;color:var(--gold-l);font-weight:900}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#8194AB}
+.demo-flag{display:inline-flex;align-items:center;gap:8px;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.35);color:var(--gold-l);font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(6,15,28,.62);display:none;align-items:center;justify-content:center;padding:22px;z-index:120;backdrop-filter:blur(3px)}
+.modal.open{display:flex}
+.modal .box{background:#fff;border-radius:20px;max-width:440px;width:100%;padding:30px;text-align:center;box-shadow:0 40px 80px -30px rgba(0,0,0,.5);animation:pop .18s ease}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal .box .ico{width:58px;height:58px;border-radius:50%;background:rgba(201,162,39,.15);display:grid;place-items:center;margin:0 auto 16px}
+.modal .box .ico svg{width:28px;height:28px;stroke:var(--gold-d);fill:none;stroke-width:2}
+.modal h3{font-size:19px;margin-bottom:8px}
+.modal p{color:var(--muted);font-size:14px;margin-bottom:20px}
+.modal .btn{width:100%}
+
+/* responsive */
+@media(max-width:1000px){
+  .hero .wrap{grid-template-columns:1fr;gap:34px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feats{grid-template-columns:repeat(2,1fr)}
+  .hours-wrap{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:760px){
+  nav.main{display:none}
+  .menu-btn{display:grid;place-items:center}
+  .head-cta .btn{display:none}
+  header.site .wrap{min-height:64px}
+  .hero{padding:46px 0 58px}
+  .hero-stats{grid-template-columns:1fr;max-width:none}
+  section{padding:52px 0}
+  .grid-3{grid-template-columns:1fr}
+  .feats{grid-template-columns:1fr}
+  .cta-band{padding:28px}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .appt{padding:20px}
+  .appt .row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="demo-strip">
+  <div class="wrap">
+    <span class="tag">نموذج تجريبي</span>
+    <span>هذا موقع <b>نموذج للعرض فقط</b> من Etlaweb — الأسماء والأسعار والمواعيد كلها وهمية.</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </span>
+      <span>
+        <span class="name">عيادة النخبة الطبية</span>
+        <span class="sub">نموذج موقع تعريفي — Etlaweb</span>
+      </span>
+    </a>
+    <nav class="main">
+      <a href="#services">التخصصات</a>
+      <a href="#doctors">الأطباء</a>
+      <a href="#hours">المواعيد</a>
+      <a href="#why">لماذا نحن</a>
+    </nav>
+    <div class="head-cta">
+      <button class="btn btn-gold" data-demo>احجز موعدك</button>
+      <button class="menu-btn" aria-label="القائمة" data-demo>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg>
+        رعاية طبية على مدار الأسبوع
+      </span>
+      <h1>رعاية تبدأ بالإنصات،<br>وتنتهي <span>بخطة علاج واضحة</span></h1>
+      <p class="lead">عيادة متعددة التخصصات: كشف دقيق، تحاليل في المكان، ومتابعة منظمة لكل حالة. صفحة واحدة تعرض التخصصات والأطباء والمواعيد، وزر حجز واضح في أعلى الصفحة.</p>
+      <div class="hero-actions">
+        <button class="btn btn-gold" data-demo>احجز موعدك الآن</button>
+        <button class="btn btn-ghost" data-demo>تعرّف على الأطباء</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>+12</b><span>سنة خبرة (بيانات تجريبية)</span></div>
+        <div class="stat"><b>8</b><span>تخصصات طبية</span></div>
+        <div class="stat"><b>7 أيام</b><span>عمل أسبوعيًا</span></div>
+      </div>
+    </div>
+
+    <div class="appt">
+      <span class="badge">نموذج شكلي</span>
+      <h3>طلب موعد سريع</h3>
+      <p class="hint">اختر التخصص والوقت المناسب — النموذج لا يرسل أي بيانات.</p>
+      <div class="field">
+        <label>التخصص</label>
+        <select>
+          <option>باطنة عامة</option>
+          <option>أطفال</option>
+          <option>أسنان</option>
+          <option>جلدية</option>
+          <option>قلب وأوعية</option>
+        </select>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label>اليوم</label>
+          <select><option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option></select>
+        </div>
+        <div class="field">
+          <label>الوقت</label>
+          <select><option>10:00 ص</option><option>12:30 م</option><option>5:00 م</option><option>7:30 م</option></select>
+        </div>
+      </div>
+      <button class="btn btn-navy" data-demo>تأكيد طلب الموعد</button>
+      <p class="note">نموذج تجريبي للعرض فقط</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">التخصصات</div>
+      <h2>تخصصات في مكان واحد</h2>
+      <p>كل بطاقة تعرض التخصص باختصار وزر لمعرفة التفاصيل، بدل صفحات طويلة لا يقرأها الزائر.</p>
+    </div>
+    <div class="grid-3">
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 6.6a5 5 0 0 0-8.8-1.5A5 5 0 0 0 3.2 6.6C1.9 10 4.5 13.4 12 19c7.5-5.6 10.1-9 8.8-12.4z"/></svg></div>
+        <h3>باطنة عامة</h3>
+        <p>تقييم شامل للأعراض، متابعة الأمراض المزمنة، وخطة تحاليل واضحة من أول زيارة.</p>
+        <button class="more" data-demo>تفاصيل التخصص <svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M5 21c1.5-4 4-6 7-6s5.5 2 7 6"/></svg></div>
+        <h3>طب الأطفال</h3>
+        <p>متابعة نمو الطفل، التطعيمات، والأعراض الشائعة بشرح مبسّط لولي الأمر.</p>
+        <button class="more" data-demo>تفاصيل التخصص <svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2 3 3 5 3 7a3 3 0 0 1-6 0c0-2 1-4 3-7z"/><path d="M6 21c0-4 2.7-7 6-7s6 3 6 7"/></svg></div>
+        <h3>الأسنان</h3>
+        <p>فحص وتنظيف، حشو، وتجميل الأسنان مع خطة علاج ومواعيد متابعة مرتبة.</p>
+        <button class="more" data-demo>تفاصيل التخصص <svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h4l2-5 3 10 2-5h5"/></svg></div>
+        <h3>قلب وأوعية</h3>
+        <p>رسم قلب، متابعة ضغط الدم والكوليسترول، وتقييم مخاطر القلب مبكرًا.</p>
+        <button class="more" data-demo>تفاصيل التخصص <svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 13c1 1.6 2.3 2.4 4 2.4s3-.8 4-2.4"/><path d="M9 9h.01M15 9h.01"/></svg></div>
+        <h3>الجلدية</h3>
+        <p>علاج مشاكل البشرة والشعر، وجلسات تجميل غير جراحية بخطة واضحة.</p>
+        <button class="more" data-demo>تفاصيل التخصص <svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button>
+      </div>
+      <div class="svc">
+        <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6l-1 5h3l-8 13 2-8H8l1-10z"/></svg></div>
+        <h3>تحاليل وأشعة</h3>
+        <p>سحب عينات وتحاليل أساسية في نفس المكان، والنتيجة تظهر في ملف المريض.</p>
+        <button class="more" data-demo>تفاصيل التخصص <svg viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white" id="doctors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">فريق العمل</div>
+      <h2>أطباء العيادة</h2>
+      <p>أسماء وألقاب وهمية داخل النموذج — في الموقع الحقيقي تُستبدل بصور وأسماء فريقك.</p>
+    </div>
+    <div class="grid-3">
+      <div class="doc">
+        <div class="top"><div class="avatar">أ.م</div></div>
+        <h3>د. أحمد مصطفى</h3>
+        <div class="role">استشاري باطنة عامة</div>
+        <p>متابعة الأمراض المزمنة والفحص الشامل. (بيانات تجريبية)</p>
+      </div>
+      <div class="doc">
+        <div class="top"><div class="avatar">س.ع</div></div>
+        <h3>د. سارة عبد الله</h3>
+        <div class="role">أخصائي طب أطفال</div>
+        <p>متابعة نمو الطفل والتطعيمات. (بيانات تجريبية)</p>
+      </div>
+      <div class="doc">
+        <div class="top"><div class="avatar">م.ح</div></div>
+        <h3>د. محمود حسن</h3>
+        <div class="role">أخصائي أسنان</div>
+        <p>علاج وتجميل الأسنان وخطة متابعة. (بيانات تجريبية)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">لماذا نحن</div>
+      <h2>أربعة أسباب تجعل الزائر يثق</h2>
+      <p>هذه الأربعة هي ما يبحث عنه المريض عادة: تنظيم، وضوح، وسهولة حجز.</p>
+    </div>
+    <div class="feats">
+      <div class="feat">
+        <div class="dot"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <b>مواعيد محترمة</b>
+        <span>حجز مسبق يقلل الانتظار، ووقت كشف كافٍ لكل حالة.</span>
+      </div>
+      <div class="feat">
+        <div class="dot"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><rect x="4" y="4" width="16" height="16" rx="4"/></svg></div>
+        <b>ملف طبي منظم</b>
+        <span>نتائج التحاليل والروشتات محفوظة في ملف واحد لكل مريض.</span>
+      </div>
+      <div class="feat">
+        <div class="dot"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4.4-3.4 7.4-8 8-4.6-.6-8-3.6-8-8V7l8-4z"/></svg></div>
+        <b>تعقيم ومعايير</b>
+        <span>إجراءات تعقيم واضحة ومعلنة، وأدوات تُستخدم لمرة واحدة عند اللزوم.</span>
+      </div>
+      <div class="feat">
+        <div class="dot"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h10M4 18h7"/></svg></div>
+        <b>شرح مبسّط</b>
+        <span>تقرير مكتوب بعد الزيارة يشرح التشخيص والخطة بلغة مفهومة.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white" id="hours">
+  <div class="wrap">
+    <div class="hours-wrap">
+      <div>
+        <span class="badge-soft">مواعيد العمل</span>
+        <h2 style="font-size:clamp(24px,3vw,32px);margin-bottom:12px">جدول واضح يقلل الاتصالات</h2>
+        <p style="color:var(--muted);font-size:15px;margin-bottom:20px">الجدول أدناه بيانات تجريبية للعرض. الزائر يرى المواعيد فورًا بدل أن يسأل عنها.</p>
+        <div class="hero-actions" style="margin-top:0">
+          <button class="btn btn-gold" data-demo>احجز في موعد متاح</button>
+          <button class="btn btn-navy" data-demo>اسأل عن تخصص</button>
+        </div>
+      </div>
+      <div class="hours">
+        <table>
+          <thead><tr><th>اليوم</th><th>المواعيد</th></tr></thead>
+          <tbody>
+            <tr><td>السبت</td><td>10:00 ص — 8:00 م</td></tr>
+            <tr><td>الأحد</td><td>10:00 ص — 8:00 م</td></tr>
+            <tr><td>الاثنين</td><td>12:00 م — 9:00 م</td></tr>
+            <tr><td>الثلاثاء</td><td>10:00 ص — 8:00 م</td></tr>
+            <tr><td>الأربعاء</td><td>12:00 م — 9:00 م</td></tr>
+            <tr><td>الخميس</td><td>10:00 ص — 6:00 م</td></tr>
+            <tr><td>الجمعة</td><td class="closed">مغلق</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">آراء</div>
+      <h2>ماذا يقول الزوار</h2>
+      <p>نصوص تجريبية توضح شكل قسم التقييمات في الموقع النهائي.</p>
+    </div>
+    <div class="grid-3">
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>«الانتظار كان قصير، والدكتور شرح الحالة بهدوء وكتب الخطة.»</p>
+        <div class="who"><i>ن.ع</i> زيارة تجريبية</div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★★</div>
+        <p>«حجزت من الموقع في دقيقة، والمواعيد كانت واضحة من غير مكالمات.»</p>
+        <div class="who"><i>ه.س</i> زيارة تجريبية</div>
+      </div>
+      <div class="quote">
+        <div class="stars">★★★★☆</div>
+        <p>«التحاليل اتعملت في نفس المكان، والنتيجة وصلت على الملف بسرعة.»</p>
+        <div class="who"><i>م.ف</i> زيارة تجريبية</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>عايز موقع زي ده لنشاطك؟</h2>
+        <p>نفس التصميم يتظبط باسمك وتخصصاتك وصورك — صفحة واحدة سريعة، متوافقة مع الموبايل.</p>
+      </div>
+      <button class="btn btn-gold" data-demo>اطلب النموذج لنشاطك</button>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark">B3</span><span style="color:#fff;font-weight:800">Etlaweb</span></div>
+        <p style="font-size:13.5px;max-width:34ch">نموذج موقع تعريفي لعيادة طبية، من تصميم Etlaweb. كل الأسماء والأرقام والمواعيد في هذه الصفحة وهمية.</p>
+        <div class="demo-flag" style="margin-top:16px">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+          نموذج تجريبي للعرض فقط
+        </div>
+      </div>
+      <div>
+        <h4>الصفحة</h4>
+        <ul>
+          <li><a href="#services">التخصصات</a></li>
+          <li><a href="#doctors">الأطباء</a></li>
+          <li><a href="#hours">المواعيد</a></li>
+          <li><a href="#why">لماذا نحن</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>التخصصات</h4>
+        <ul>
+          <li><a href="#services">باطنة عامة</a></li>
+          <li><a href="#services">طب الأطفال</a></li>
+          <li><a href="#services">الأسنان</a></li>
+          <li><a href="#services">الجلدية</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>الحجز</h4>
+        <p style="font-size:13.5px;margin-bottom:14px">زر الحجز في الموقع الحقيقي يوصل لواتساب أو نموذج حجز حقيقي. هنا شكلي فقط.</p>
+        <button class="btn btn-gold" style="padding:10px 18px;font-size:13.5px" data-demo>احجز موعدك</button>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Etlaweb — نموذج تجريبي. لا يوجد في هذه الصفحة أي بيانات تواصل.</span>
+      <span>تصميم وتنفيذ: Etlaweb</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+  <div class="box">
+    <div class="ico"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div>
+    <h3 id="demoTitle">نموذج تجريبي للعرض فقط</h3>
+    <p>كل أزرار الحجز والتواصل في هذه الصفحة شكلية. في الموقع النهائي يتحدد زر الحجز على وسيلة التواصل اللي تختارها.</p>
+    <button class="btn btn-navy" id="closeModal">تمام</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var modal = document.getElementById('demoModal');
+  document.addEventListener('click', function(e){
+    var t = e.target.closest('[data-demo]');
+    if(t){ e.preventDefault(); modal.classList.add('open'); }
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+})();
+</script>
+</body>
+</html>
