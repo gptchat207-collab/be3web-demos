@@ -3,528 +3,433 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>مركز إنجاز للخدمات — نموذج موقع خدمات وحجز | Etlaweb</title>
-<meta name="description" content="نموذج موقع خدمات: خدمات بأسعار، جدول مواعيد أسبوعي، ونظام حجز شكلي. نموذج تجريبي للعرض فقط من Etlaweb.">
-<meta name="theme-color" content="#0A1D37">
-<meta property="og:title" content="مركز إنجاز للخدمات — نموذج موقع خدمات وحجز">
-<meta property="og:description" content="نموذج تجريبي لموقع خدمات من Etlaweb: جدول مواعيد وحجز شكلي وخدمات بأسعار.">
+<title>مسار — نموذج موقع خدمات وحجز | Etlaweb</title>
+<meta name="description" content="نموذج موقع خدمات بتصميم حديث: خدمات، جدول مواعيد، وحجز شكلي. نموذج تجريبي للعرض فقط من Etlaweb.">
+<meta name="theme-color" content="#6C4CF1">
+<meta property="og:title" content="مسار — نموذج موقع خدمات وحجز">
+<meta property="og:description" content="نموذج تجريبي لموقع خدمات من Etlaweb.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1D37'/%3E%3Cpath d='M20 34l8 8 16-18' fill='none' stroke='%23C9A227' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%236C4CF1'/%3E%3Cpath d='M18 40l10-12 8 8 10-14' fill='none' stroke='%23fff' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --navy:#0A1D37; --navy-2:#0F2A4A; --navy-3:#08162A;
-  --gold:#C9A227; --gold-l:#E6CE74; --gold-d:#A5811A;
-  --ink:#12233B; --muted:#5D6E85; --line:#E5E9F0; --bg:#F6F8FB;
-  --shadow:0 18px 40px -24px rgba(10,29,55,.35);
+  --purple:#6C4CF1; --purple-d:#5233D6; --purple-l:#EFEBFF; --purple-xl:#F8F6FF;
+  --ink:#14142B; --muted:#6E6E86; --line:#E6E4F0; --gray:#F5F5F8; --white:#fff;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased}
+body{margin:0;font-family:'Cairo',system-ui,Tahoma,sans-serif;color:var(--ink);background:#fff;line-height:1.85;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
-.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
-h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:-.2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 30px}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:-.4px}
 p{margin:0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;font-weight:700;font-size:15px;padding:13px 24px;border-radius:12px;transition:transform .18s ease, box-shadow .18s ease, background .18s ease}
-.btn:active{transform:translateY(1px)}
-.btn-gold{background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#221a02;box-shadow:0 12px 24px -14px rgba(201,162,39,.9)}
-.btn-navy{background:var(--navy);color:#fff}
-.btn-navy:hover{background:var(--navy-2)}
-.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
-.btn-ghost:hover{background:rgba(255,255,255,.09)}
 
-.demo-strip{background:var(--navy-3);color:#D9C07A;font-size:12.5px}
-.demo-strip .wrap{display:flex;gap:10px;align-items:center;justify-content:center;min-height:38px;text-align:center;flex-wrap:wrap}
-.demo-strip b{color:#fff}
-.demo-strip .tag{background:rgba(201,162,39,.16);border:1px solid rgba(201,162,39,.45);color:var(--gold-l);padding:2px 9px;border-radius:999px;font-weight:700;font-size:11.5px}
+.demo-note{background:var(--purple-xl);color:#5B4BA8;font-size:12px;text-align:center;padding:9px 16px;border-bottom:1px solid #EDE9FB}
 
-header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header.site .wrap{display:flex;align-items:center;gap:14px;min-height:74px}
-.logo{display:flex;align-items:center;gap:11px;flex:1}
-.logo .mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(160deg,var(--navy-2),var(--navy));display:grid;place-items:center}
-.logo .mark svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.logo .name{font-weight:900;font-size:17px}
-.logo .sub{font-size:11.5px;color:var(--muted);line-height:1.2}
-nav.main{display:flex;gap:24px;font-size:14.5px;font-weight:600;color:#2C3E57}
-nav.main a:hover{color:var(--gold-d)}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:30px;min-height:84px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.6px}
+.brand i{width:26px;height:26px;border-radius:8px;background:var(--purple);display:grid;place-items:center}
+.brand i svg{width:14px;height:14px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round}
+nav{margin-inline-start:auto;display:flex;gap:30px;font-size:14px;color:#4A4A63}
+nav a:hover{color:var(--purple)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:12px;padding:14px 26px;font-size:14.5px;font-weight:700;cursor:pointer;transition:.18s}
+.btn-p{background:var(--purple);color:#fff;box-shadow:0 16px 30px -18px rgba(108,76,241,.9)}
+.btn-p:hover{background:var(--purple-d)}
+.btn-o{background:#fff;color:var(--purple);border:1.5px solid #D9D0FF}
+.btn-o:hover{background:var(--purple-xl)}
+.btn-lite{background:rgba(255,255,255,.16);color:#fff;border:1.5px solid rgba(255,255,255,.4)}
 
-.hero{background:radial-gradient(900px 420px at 88% -20%, rgba(201,162,39,.2), transparent 60%),linear-gradient(150deg,#0A1D37,#0C2342 58%,#08172C);color:#fff;padding:60px 0 74px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1px);background-size:26px 26px;pointer-events:none}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1fr .92fr;gap:44px;align-items:start}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(201,162,39,.4);color:var(--gold-l);font-size:13px;font-weight:700;padding:7px 15px;border-radius:999px}
-.hero h1{font-size:clamp(28px,3.9vw,45px);font-weight:900;margin:18px 0 14px;line-height:1.3}
-.hero h1 span{color:var(--gold-l)}
-.hero p.lead{color:#C3D0E2;font-size:16px;max-width:50ch}
-.hero-actions{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
-.hero-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:34px;max-width:520px}
-.hero-facts div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:12px 14px;font-size:12.5px;color:#A9BACF}
-.hero-facts b{display:block;color:#fff;font-size:19px;font-weight:900}
+/* split hero */
+.hero{display:grid;grid-template-columns:1.02fr .98fr;min-height:560px}
+.hero .txt{padding:88px 0 88px;display:flex;flex-direction:column;justify-content:center;padding-inline-start:max(30px,calc((100vw - 1120px)/2 + 30px));padding-inline-end:34px}
+.hero .kick{color:var(--purple);font-size:12.5px;font-weight:700;letter-spacing:1.4px;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,4vw,50px);font-weight:800;line-height:1.25;max-width:15ch}
+.hero h1 span{color:var(--purple)}
+.hero p{color:var(--muted);font-size:15.5px;margin-top:20px;max-width:46ch}
+.hero .acts{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.hero .art{background:linear-gradient(150deg,#6C4CF1,#4B2FD0 60%,#2E1B8F);position:relative;overflow:hidden;display:grid;place-items:center;padding:40px}
+.hero .art::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid rgba(255,255,255,.18);top:-120px;left:-140px}
+.hero .art::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(255,255,255,.07);bottom:-100px;right:-60px}
+.hero .art .panel{position:relative;background:#fff;border-radius:22px;padding:22px;width:100%;max-width:330px;box-shadow:0 40px 60px -30px rgba(20,10,60,.6)}
+.hero .art .panel h4{font-size:13px;color:var(--muted);font-weight:500;margin-bottom:14px}
+.hero .art .row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}
+.hero .art .row:last-of-type{border:0}
+.hero .art .row b{color:var(--ink);font-weight:700}
+.hero .art .chip{background:var(--purple-l);color:var(--purple-d);font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:7px}
+.hero .art .mini{margin-top:14px;background:var(--purple);color:#fff;border-radius:10px;text-align:center;padding:10px;font-size:12.5px;font-weight:700}
 
-/* booking card */
-.book{background:#fff;color:var(--ink);border-radius:20px;padding:24px;box-shadow:0 40px 70px -40px rgba(0,0,0,.6);position:relative}
-.book .badge{position:absolute;top:-14px;left:22px;background:var(--gold);color:#241c02;font-size:11.5px;font-weight:800;padding:5px 12px;border-radius:999px}
-.book h3{font-size:18px;margin-bottom:3px}
-.book .hint{font-size:12.5px;color:var(--muted);margin-bottom:16px}
-.book label{display:block;font-size:12.5px;font-weight:700;color:#37485F;margin:14px 0 7px}
-.book select,.book input{width:100%;font-family:inherit;font-size:14px;padding:11px 13px;border:1.5px solid var(--line);border-radius:10px;background:#FBFCFE;color:var(--ink)}
-.book select:focus,.book input:focus{outline:0;border-color:var(--gold);background:#fff}
-.days{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
-.day{border:1.5px solid var(--line);background:#FBFCFE;border-radius:10px;padding:8px 4px;text-align:center;cursor:pointer;transition:.15s}
-.day:hover{border-color:#C9D3E1}
-.day.sel{background:var(--navy);border-color:var(--navy);color:#fff}
-.day b{display:block;font-size:12px;font-weight:800}
-.day span{font-size:11px;color:var(--muted)}
-.day.sel span{color:#C7D6E8}
-.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:2px}
-.slot{border:1.5px solid var(--line);background:#FBFCFE;border-radius:9px;padding:8px 4px;font-size:12.5px;font-weight:700;color:#2E405A;cursor:pointer;transition:.15s}
-.slot:hover{border-color:var(--gold)}
-.slot.sel{background:rgba(201,162,39,.18);border-color:var(--gold);color:#6b5410}
-.slot.off{opacity:.42;cursor:not-allowed;text-decoration:line-through}
-.book .btn{width:100%;margin-top:18px}
-.book .note{font-size:11.5px;color:var(--muted);text-align:center;margin-top:10px}
+/* wide list */
+section{padding:104px 0}
+.sec-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:26px;margin-bottom:44px;flex-wrap:wrap}
+.sec-intro h2{font-size:clamp(23px,3vw,34px);max-width:20ch}
+.sec-intro p{color:var(--muted);font-size:14.5px;max-width:38ch}
 
-section{padding:68px 0}
-.sec-head{max-width:660px;margin:0 auto 40px;text-align:center}
-.sec-head .kicker{color:var(--gold-d);font-weight:800;font-size:12.5px;letter-spacing:1.3px}
-.sec-head h2{font-size:clamp(23px,2.9vw,32px);margin:9px 0 11px}
-.sec-head p{color:var(--muted);font-size:15px}
-.bg-white{background:#fff}
+.rows{border-top:1px solid var(--line)}
+.row-item{display:grid;grid-template-columns:64px 1.4fr 1fr auto;gap:26px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line);transition:.18s}
+.row-item:hover{background:var(--purple-xl)}
+.row-item .no{font-size:13px;font-weight:700;color:#B9B2E8}
+.row-item h3{font-size:17.5px;margin-bottom:5px}
+.row-item p{font-size:13.5px;color:var(--muted)}
+.row-item .price{font-size:14.5px;font-weight:700;color:var(--ink);white-space:nowrap}
+.row-item .price small{display:block;font-size:11.5px;color:var(--muted);font-weight:500}
+.row-item .pick{border:1.5px solid var(--line);background:#fff;color:var(--purple);border-radius:10px;padding:9px 18px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}
+.row-item .pick:hover{border-color:var(--purple);background:var(--purple);color:#fff}
 
-.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;transition:transform .2s, box-shadow .2s}
-.svc:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.svc .ico{width:48px;height:48px;border-radius:13px;background:linear-gradient(150deg,#F3F6FB,#E8EEF7);border:1px solid #DCE4EF;display:grid;place-items:center;margin-bottom:14px}
-.svc .ico svg{width:24px;height:24px;stroke:var(--navy-2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.svc h3{font-size:16.5px;margin-bottom:6px}
-.svc p{font-size:13.5px;color:var(--muted)}
-.svc .meta{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
-.svc .meta b{font-size:15px;color:var(--navy);font-weight:900}
-.svc .meta span{font-size:11.5px;color:var(--muted)}
-.svc .pick{margin-top:14px;width:100%}
+/* timeline */
+.steps{background:var(--gray)}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;margin-top:10px}
+.timeline::before{content:"";position:absolute;top:17px;right:6%;left:6%;height:2px;background:linear-gradient(90deg,var(--purple),#D9D0FF)}
+.tl{position:relative;padding:0 18px;text-align:center}
+.tl .dot{width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid var(--purple);display:grid;place-items:center;margin:0 auto 20px;font-size:13px;font-weight:800;color:var(--purple);position:relative;z-index:1}
+.tl b{display:block;font-size:14.5px;margin-bottom:6px}
+.tl span{font-size:12.5px;color:var(--muted);line-height:1.8}
 
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
-.step{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px;position:relative}
-.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;right:20px;width:30px;height:30px;border-radius:9px;background:var(--navy);color:var(--gold-l);display:grid;place-items:center;font-weight:900;font-size:13.5px}
-.step b{display:block;margin:10px 0 6px;font-size:15px}
-.step span{font-size:13.5px;color:var(--muted)}
+/* booking wide panel */
+.book{background:linear-gradient(120deg,#F8F6FF,#fff);border:1px solid #EDE9FB;border-radius:28px;padding:44px;display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.book h2{font-size:clamp(21px,2.6vw,29px);margin-bottom:12px}
+.book .lead{color:var(--muted);font-size:14px;margin-bottom:24px}
+.book .meta{display:grid;gap:12px;margin-top:26px}
+.book .meta div{display:flex;gap:10px;align-items:center;font-size:13px;color:#4A4A63}
+.book .meta svg{width:17px;height:17px;stroke:var(--purple);fill:none;stroke-width:2;flex:none}
+form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+form label{display:block;font-size:12px;font-weight:700;color:#4A4A63;margin:0 0 8px}
+form select,form input{width:100%;font-family:inherit;font-size:14px;color:var(--ink);background:#FAFAFC;border:1.5px solid var(--line);border-radius:11px;padding:12px 14px;outline:0}
+form select:focus,form input:focus{border-color:var(--purple);background:#fff}
+.field{margin-bottom:16px}
+.days{display:flex;gap:8px;overflow:auto;padding-bottom:4px}
+.day{flex:0 0 auto;border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:9px 13px;text-align:center;cursor:pointer;min-width:64px}
+.day b{display:block;font-size:12px;font-weight:700}
+.day span{font-size:10.5px;color:var(--muted)}
+.day.on{background:var(--purple);border-color:var(--purple);color:#fff}
+.day.on span{color:#DDD5FF}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 4px;font-size:12px;font-weight:700;color:#4A4A63;cursor:pointer}
+.slot.on{background:var(--purple-l);border-color:var(--purple);color:var(--purple-d)}
+.slot.off{opacity:.4;cursor:not-allowed;text-decoration:line-through}
+form .btn{width:100%;margin-top:6px}
 
-/* schedule table */
-.hours{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.hours table{width:100%;border-collapse:collapse;font-size:14.5px}
-.hours th{background:var(--navy);color:#fff;font-size:13.5px;padding:14px 18px;text-align:right;font-weight:700}
-.hours td{padding:13px 18px;border-bottom:1px solid var(--line);color:#2E405A}
-.hours tr:last-child td{border-bottom:0}
-.hours td:nth-child(2),.hours td:nth-child(3){white-space:nowrap;font-weight:700;color:var(--navy)}
-.hours .closed{color:#B23B3B !important}
-.two{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:start}
+/* faq split */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.faq .side h2{font-size:clamp(22px,2.8vw,32px);margin-bottom:12px}
+.faq .side p{color:var(--muted);font-size:14px}
+.q{border-bottom:1px solid var(--line)}
+.q summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:700;font-size:14.5px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.q summary::-webkit-details-marker{display:none}
+.q summary::after{content:"+";color:var(--purple);font-weight:800;font-size:20px}
+.q[open] summary::after{content:"−"}
+.q p{font-size:13.5px;color:var(--muted);padding:0 0 20px}
 
-/* faq */
-.faq{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
-.faq summary{cursor:pointer;padding:17px 20px;font-weight:700;font-size:14.5px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";color:var(--gold-d);font-weight:900;font-size:19px;line-height:1}
-.faq[open] summary::after{content:"−"}
-.faq p{padding:0 20px 18px;color:var(--muted);font-size:14px}
+footer{background:var(--gray);padding:56px 0 26px}
+footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:36px}
+footer b{font-size:13.5px;display:block;margin-bottom:12px}
+footer p,footer a{font-size:13px;color:var(--muted)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer a:hover{color:var(--purple)}
+footer .end{margin-top:34px;padding-top:18px;border-top:1px solid #E3E1EC;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12px;color:#8B8BA0}
 
-.cta-band{background:linear-gradient(135deg,var(--navy),#123056);color:#fff;border-radius:22px;padding:42px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;position:relative;overflow:hidden}
-.cta-band::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:22px 22px}
-.cta-band > *{position:relative}
-.cta-band h2{font-size:clamp(20px,2.5vw,28px);margin-bottom:8px}
-.cta-band p{color:#BFD0E4;font-size:14.5px}
-
-footer.site{background:var(--navy-3);color:#A9BACF;padding:54px 0 24px}
-.foot-grid{display:grid;grid-template-columns:1.5fr .8fr .8fr 1fr;gap:30px}
-footer.site h4{color:#fff;font-size:14.5px;margin-bottom:14px}
-footer.site a,footer.site li{font-size:13.5px;color:#A9BACF}
-footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
-footer.site a:hover{color:var(--gold-l)}
-.foot-logo{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.foot-logo .mark{width:38px;height:38px;border-radius:11px;background:rgba(201,162,39,.16);border:1px solid rgba(201,162,39,.4);display:grid;place-items:center;color:var(--gold-l);font-weight:900}
-.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:34px;padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#8194AB}
-.demo-flag{display:inline-flex;align-items:center;gap:8px;background:rgba(201,162,39,.12);border:1px solid rgba(201,162,39,.35);color:var(--gold-l);font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px}
-
-.modal{position:fixed;inset:0;background:rgba(6,15,28,.62);display:none;align-items:center;justify-content:center;padding:22px;z-index:130;backdrop-filter:blur(3px)}
-.modal.open{display:flex}
-.modal .box{background:#fff;border-radius:20px;max-width:450px;width:100%;padding:30px;text-align:center;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
-.modal .box .ico{width:58px;height:58px;border-radius:50%;background:rgba(201,162,39,.15);display:grid;place-items:center;margin:0 auto 16px}
-.modal .box .ico svg{width:28px;height:28px;stroke:var(--gold-d);fill:none;stroke-width:2}
-.modal h3{font-size:19px;margin-bottom:8px}
-.modal p{color:var(--muted);font-size:14px;margin-bottom:20px}
+.modal{position:fixed;inset:0;background:rgba(20,20,43,.5);display:none;place-items:center;padding:20px;z-index:100}
+.modal.on{display:grid}
+.modal .box{background:#fff;border-radius:24px;padding:34px 30px;max-width:430px;width:100%;text-align:center}
+.modal .ic{width:60px;height:60px;border-radius:18px;background:var(--purple-l);display:grid;place-items:center;margin:0 auto 18px}
+.modal .ic svg{width:26px;height:26px;stroke:var(--purple);fill:none;stroke-width:2}
+.modal h3{font-size:18px;margin-bottom:8px}
+.modal p{font-size:13px;color:var(--muted);margin-bottom:20px}
+.modal .sum{background:#FAFAFC;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:right;font-size:13px;color:#4A4A63;margin-bottom:18px;display:none}
+.modal .sum b{color:var(--ink)}
 .modal .btn{width:100%}
-.modal .sum{background:#F7F9FC;border:1px solid var(--line);border-radius:12px;padding:13px 16px;text-align:right;font-size:13.5px;color:#2E405A;margin-bottom:18px}
-.modal .sum b{color:var(--navy)}
 
-@media(max-width:1000px){
-  .hero .wrap{grid-template-columns:1fr;gap:30px}
-  .grid-3{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .two{grid-template-columns:1fr}
-  .foot-grid{grid-template-columns:1fr 1fr}
+@media(max-width:980px){
+  .hero{grid-template-columns:1fr;min-height:0}
+  .hero .txt{padding:60px 30px 46px}
+  .hero .art{padding:34px 30px 44px}
+  .row-item{grid-template-columns:40px 1fr;gap:14px}
+  .row-item .price,.row-item .pick{grid-column:2}
+  .row-item .pick{justify-self:start;margin-top:8px}
+  .book{grid-template-columns:1fr;padding:32px;gap:28px}
+  .faq{grid-template-columns:1fr;gap:24px}
+  .timeline{grid-template-columns:repeat(2,1fr);gap:26px}
+  .timeline::before{display:none}
+  footer .cols{grid-template-columns:1fr 1fr}
 }
-@media(max-width:760px){
-  nav.main{display:none}
-  .head-cta{display:none}
-  header.site .wrap{min-height:66px;gap:8px}
-  .logo .name{font-size:15px}
-  .logo .sub{font-size:10.5px}
-  .logo .mark{width:38px;height:38px}
-  .hero{padding:40px 0 52px}
-  .grid-3{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
-  section{padding:48px 0}
-  .hero-facts{grid-template-columns:1fr;max-width:none}
-  .cta-band{padding:26px}
-  .foot-grid{grid-template-columns:1fr;gap:22px}
-  .book{padding:20px}
-  .days{grid-template-columns:repeat(4,1fr)}
+@media(max-width:700px){
+  nav{display:none}
+  header .wrap{min-height:68px;gap:12px}
+  header .btn{padding:11px 18px;font-size:13px;margin-inline-start:auto}
+  section{padding:62px 0}
+  .hero h1{font-size:30px}
+  .hero p{font-size:14.5px}
+  .slots{grid-template-columns:repeat(3,1fr)}
+  .book{padding:24px;border-radius:20px}
+  form{padding:20px}
+  footer .cols{grid-template-columns:1fr;gap:24px}
+  .sec-intro{margin-bottom:30px}
 }
 </style>
 </head>
 <body>
 
-<div class="demo-strip">
-  <div class="wrap">
-    <span class="tag">نموذج تجريبي</span>
-    <span>هذا موقع <b>نموذج للعرض فقط</b> من Etlaweb — الخدمات والأسعار والمواعيد كلها وهمية، والحجز شكلي.</span>
-  </div>
-</div>
+<div class="demo-note">نموذج تجريبي للعرض فقط من Etlaweb — الخدمات والأسعار والمواعيد وهمية، والحجز شكلي</div>
 
-<header class="site">
+<header>
   <div class="wrap">
-    <a class="logo" href="#top">
-      <span class="mark"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg></span>
-      <span>
-        <span class="name">مركز إنجاز للخدمات</span>
-        <span class="sub">نموذج موقع خدمات وحجز — Etlaweb</span>
-      </span>
-    </a>
-    <nav class="main">
+    <span class="brand"><i><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16l6-7 4 4 6-9"/></svg></i>مسار</span>
+    <nav>
       <a href="#services">الخدمات</a>
-      <a href="#booking">الحجز</a>
-      <a href="#how">كيف يعمل</a>
-      <a href="#faq">أسئلة شائعة</a>
+      <a href="#how">طريقة العمل</a>
+      <a href="#book">الحجز</a>
+      <a href="#faq">أسئلة</a>
     </nav>
-    <div class="head-cta">
-      <a class="btn btn-gold" href="#booking" style="padding:11px 18px;font-size:14px">احجز موعد</a>
-    </div>
+    <a class="btn btn-p" href="#book">احجز الآن</a>
   </div>
 </header>
 
-<section class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>
-        حجز أونلاين بدون مكالمات
-      </span>
-      <h1>اخدم عميلك بميعاد محدد،<br><span>مش بطابور انتظار</span></h1>
-      <p class="lead">نموذج موقع خدمات: كل خدمة بسعرها ومدة تنفيذها، جدول مواعيد أسبوعي واضح، وحجز من ثلاث خطوات. الحجز في النموذج شكلي ولا يرسل بيانات.</p>
-      <div class="hero-actions">
-        <a class="btn btn-gold" href="#booking">ابدأ الحجز</a>
-        <a class="btn btn-ghost" href="#services">شوف الخدمات</a>
-      </div>
-      <div class="hero-facts">
-        <div><b>+15</b>خدمة (بيانات تجريبية)</div>
-        <div><b>30 د</b>مدة الاستشارة</div>
-        <div><b>7 أيام</b>عمل أسبوعيًا</div>
-      </div>
-    </div>
-
-    <div class="book" id="booking">
-      <span class="badge">حجز شكلي</span>
-      <h3>احجز موعدك</h3>
-      <p class="hint">اختر الخدمة واليوم والوقت — ثم تأكيد. لا يتم إرسال أي بيانات.</p>
-
-      <label>الخدمة</label>
-      <select id="svcSel">
-        <option data-price="300" data-dur="30 دقيقة">استشارة أعمال — 30 دقيقة</option>
-        <option data-price="750" data-dur="ساعة">مراجعة مستندات — ساعة</option>
-        <option data-price="1200" data-dur="زيارة">تأسيس نشاط — زيارة</option>
-        <option data-price="500" data-dur="45 دقيقة">استشارة تسويق — 45 دقيقة</option>
-      </select>
-
-      <label>اختر اليوم</label>
-      <div class="days" id="days"></div>
-
-      <label>اختر الوقت</label>
-      <div class="slots" id="slots"></div>
-
-      <label>الاسم</label>
-      <input type="text" id="nameIn" placeholder="اكتب اسمك هنا (نموذج فقط)">
-
-      <button class="btn btn-gold" id="confirmBtn">تأكيد الحجز</button>
-      <p class="note">نموذج تجريبي للعرض فقط</p>
+<div class="hero">
+  <div class="txt">
+    <span class="kick">خدمات أعمال ومتابعة</span>
+    <h1>مسار واضح لشغلك،<br>من أول سؤال <span>لآخر ورقة</span></h1>
+    <p>نموذج موقع خدمات: كل خدمة بسعرها ومدتها، حجز في ثلاث خطوات، وجدول مواعيد يعرض المتاح والمحجوز. الحجز هنا شكلي ولا يرسل بيانات.</p>
+    <div class="acts">
+      <a class="btn btn-p" href="#book">ابدأ الحجز</a>
+      <a class="btn btn-o" href="#services">شوف الخدمات</a>
     </div>
   </div>
-</section>
+  <div class="art">
+    <div class="panel">
+      <h4>ملخص الحجز (نموذج)</h4>
+      <div class="row"><span>الخدمة</span><b>استشارة أعمال</b></div>
+      <div class="row"><span>المدة</span><b>30 دقيقة</b></div>
+      <div class="row"><span>السعر</span><b>300 جنيه</b></div>
+      <div class="row"><span>الحالة</span><span class="chip">متاح</span></div>
+      <div class="mini">تأكيد فوري (شكلي)</div>
+    </div>
+  </div>
+</div>
 
 <section id="services">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">الخدمات</div>
-      <h2>خدمات بسعر ومدة واضحة</h2>
-      <p>كل خدمة تعرض السعر والمدة وزر «احجز» يفتح نموذج الحجز — بدل ما يسأل العميل عن السعر.</p>
+    <div class="sec-intro">
+      <h2>خدمات بسعر ومدة معروفة قبل الحجز</h2>
+      <p>قائمة عريضة بدل كروت متكررة: كل خدمة في سطر، بالسعر والمدة وزر الحجز.</p>
     </div>
-    <div class="grid-3">
-      <div class="svc">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19V9l8-5 8 5v10"/><path d="M9 19v-5h6v5"/></svg></div>
-        <h3>تأسيس نشاط</h3>
-        <p>خطوات التأسيس، المستندات المطلوبة، والمدة المتوقعة — بمراجعة واحدة.</p>
-        <div class="meta"><b>من 1,200 جنيه</b><span>زيارة واحدة</span></div>
-        <button class="btn btn-navy pick" data-pick="تأسيس نشاط — زيارة">احجز هذه الخدمة</button>
+    <div class="rows">
+      <div class="row-item">
+        <span class="no">01</span>
+        <div><h3>استشارة أعمال</h3><p>جلسة قصيرة لتحديد أولويات النشاط وخطة الشهر القادم.</p></div>
+        <div class="price">300 جنيه<small>30 دقيقة</small></div>
+        <button class="pick" data-pick="استشارة أعمال">احجز</button>
       </div>
-      <div class="svc">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h6M10 16h6"/></svg></div>
-        <h3>مراجعة مستندات</h3>
-        <p>مراجعة عقد أو مستند، مع ملاحظات مكتوبة قبل التوقيع.</p>
-        <div class="meta"><b>750 جنيه</b><span>ساعة</span></div>
-        <button class="btn btn-navy pick" data-pick="مراجعة مستندات — ساعة">احجز هذه الخدمة</button>
+      <div class="row-item">
+        <span class="no">02</span>
+        <div><h3>مراجعة مستندات</h3><p>مراجعة عقد أو مستند مع ملاحظات مكتوبة قبل التوقيع.</p></div>
+        <div class="price">750 جنيه<small>ساعة</small></div>
+        <button class="pick" data-pick="مراجعة مستندات">احجز</button>
       </div>
-      <div class="svc">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 20V6a2 2 0 0 1 2-2h9l5 5v11"/><path d="M8 12h8M8 16h5"/></svg></div>
-        <h3>استشارة أعمال</h3>
-        <p>جلسة قصيرة لتحديد أولويات النشاط وخطة الشهر القادم.</p>
-        <div class="meta"><b>300 جنيه</b><span>30 دقيقة</span></div>
-        <button class="btn btn-navy pick" data-pick="استشارة أعمال — 30 دقيقة">احجز هذه الخدمة</button>
+      <div class="row-item">
+        <span class="no">03</span>
+        <div><h3>تأسيس نشاط</h3><p>خطوات التأسيس والمستندات المطلوبة والمدة المتوقعة.</p></div>
+        <div class="price">1,200 جنيه<small>زيارة</small></div>
+        <button class="pick" data-pick="تأسيس نشاط">احجز</button>
       </div>
-      <div class="svc">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12l4-8h8l4 8-8 8-8-8z"/></svg></div>
-        <h3>استشارة تسويق</h3>
-        <p>خطة محتوى وحملات لثلاثين يومًا، مع طريقة قياس النتائج.</p>
-        <div class="meta"><b>500 جنيه</b><span>45 دقيقة</span></div>
-        <button class="btn btn-navy pick" data-pick="استشارة تسويق — 45 دقيقة">احجز هذه الخدمة</button>
+      <div class="row-item">
+        <span class="no">04</span>
+        <div><h3>استشارة تسويق</h3><p>خطة محتوى وحملات لثلاثين يومًا مع طريقة قياس النتائج.</p></div>
+        <div class="price">500 جنيه<small>45 دقيقة</small></div>
+        <button class="pick" data-pick="استشارة تسويق">احجز</button>
       </div>
-      <div class="svc">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div>
-        <h3>متابعة دورية</h3>
-        <p>مراجعة شهرية للملفات والمواعيد، وتقرير مختصر بالحالة.</p>
-        <div class="meta"><b>من 900 جنيه</b><span>شهريًا</span></div>
-        <button class="btn btn-navy pick" data-pick="متابعة دورية">احجز هذه الخدمة</button>
-      </div>
-      <div class="svc">
-        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .8-4.4 4.2 1.1 6-5.3-3-5.3 3 1.1-6L3.4 9.4l6-.8L12 3z"/></svg></div>
-        <h3>خدمة مخصصة</h3>
-        <p>لو احتياجك مختلف، اطلب موعد مناقشة ويتم تحديد النطاق والسعر.</p>
-        <div class="meta"><b>حسب الطلب</b><span>يُحدد لاحقًا</span></div>
-        <button class="btn btn-navy pick" data-pick="خدمة مخصصة">احجز هذه الخدمة</button>
+      <div class="row-item">
+        <span class="no">05</span>
+        <div><h3>متابعة دورية</h3><p>مراجعة شهرية للملفات والمواعيد وتقرير مختصر بالحالة.</p></div>
+        <div class="price">من 900 جنيه<small>شهريًا</small></div>
+        <button class="pick" data-pick="متابعة دورية">احجز</button>
       </div>
     </div>
   </div>
 </section>
 
-<section class="bg-white" id="how">
+<section class="steps" id="how">
   <div class="wrap">
-    <div class="sec-head">
-      <div class="kicker">كيف يعمل</div>
-      <h2>الحجز في ثلاث خطوات</h2>
-      <p>خطوات قصيرة وواضحة — كل خطوة تقلل احتمال انسحاب العميل قبل التأكيد.</p>
+    <div class="sec-intro">
+      <h2>أربع خطوات من الحجز للتسليم</h2>
+      <p>كل خطوة مكتوبة بوضوح، فالعميل يعرف هو فين وإيه الجاي.</p>
     </div>
-    <div class="steps">
-      <div class="step"><b>اختر الخدمة</b><span>كل خدمة بسعرها ومدتها مكتوبة قبل الحجز.</span></div>
-      <div class="step"><b>اختر اليوم والوقت</b><span>المواعيد المتاحة تظهر فورًا، والمحجوز يظهر مغلقًا.</span></div>
-      <div class="step"><b>أكد الحجز</b><span>تأكيد فوري على الشاشة، ورسالة تذكير قبل الموعد.</span></div>
-      <div class="step"><b>احضر أو اتصال</b><span>الخدمة تحدد إن كانت بزيارة أو أونلاين.</span></div>
+    <div class="timeline">
+      <div class="tl"><span class="dot">1</span><b>اختر الخدمة</b><span>السعر والمدة ظاهرين قبل أي حجز.</span></div>
+      <div class="tl"><span class="dot">2</span><b>اختر اليوم والوقت</b><span>المواعيد المتاحة تظهر، والمحجوز يظهر مغلقًا.</span></div>
+      <div class="tl"><span class="dot">3</span><b>أكد الحجز</b><span>ملخص فوري على الشاشة قبل التأكيد.</span></div>
+      <div class="tl"><span class="dot">4</span><b>استلم الشغل</b><span>تسليم في الميعاد مع ملاحظات مكتوبة.</span></div>
     </div>
   </div>
 </section>
 
-<section>
+<section id="book">
   <div class="wrap">
-    <div class="two">
+    <div class="book">
       <div>
-        <div class="kicker" style="color:var(--gold-d);font-weight:800;font-size:12.5px;letter-spacing:1.3px">المواعيد</div>
-        <h2 style="font-size:clamp(22px,2.8vw,31px);margin:8px 0 12px">جدول العمل الأسبوعي</h2>
-        <p style="color:var(--muted);font-size:15px;margin-bottom:20px">الجدول يقلل الأسئلة المتكررة، ويحدد توقعات العميل من أول زيارة. البيانات هنا تجريبية.</p>
-        <div class="hero-actions" style="margin-top:0">
-          <a class="btn btn-gold" href="#booking">احجز موعد</a>
-          <button class="btn btn-navy" data-demo>اسأل عن خدمة</button>
+        <h2>احجز موعدك</h2>
+        <p class="lead">اختر الخدمة واليوم والوقت، وشوف ملخص الحجز قبل التأكيد. كل ده شكلي داخل النموذج.</p>
+        <div class="meta">
+          <div><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> مواعيد من 10:00 ص لـ 8:00 م</div>
+          <div><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/></svg> حجز حتى 7 أيام قدام</div>
+          <div><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v6c0 4.4-3.4 7.4-8 8-4.6-.6-8-3.6-8-8V7l8-4z"/></svg> بيانات الحجز لا تُرسل</div>
         </div>
       </div>
-      <div class="hours">
-        <table>
-          <thead><tr><th>اليوم</th><th>من</th><th>إلى</th></tr></thead>
-          <tbody>
-            <tr><td>السبت</td><td>10:00 ص</td><td>6:00 م</td></tr>
-            <tr><td>الأحد</td><td>10:00 ص</td><td>6:00 م</td></tr>
-            <tr><td>الاثنين</td><td>12:00 م</td><td>8:00 م</td></tr>
-            <tr><td>الثلاثاء</td><td>10:00 ص</td><td>6:00 م</td></tr>
-            <tr><td>الأربعاء</td><td>12:00 م</td><td>8:00 م</td></tr>
-            <tr><td>الخميس</td><td>10:00 ص</td><td>4:00 م</td></tr>
-            <tr><td>الجمعة</td><td class="closed">مغلق</td><td class="closed">—</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="bg-white" id="faq">
-  <div class="wrap" style="max-width:820px">
-    <div class="sec-head">
-      <div class="kicker">أسئلة شائعة</div>
-      <h2>أسئلة يسألها العميل قبل الحجز</h2>
-      <p>إجابات جاهزة توفر وقت المكالمات المتكررة.</p>
-    </div>
-    <details class="faq" open><summary>هل الحجز في هذه الصفحة حقيقي؟</summary><p>لا. هذه صفحة نموذج للعرض فقط من Etlaweb: الحجز شكلي ولا يُرسل أي بيانات ولا يوجد تأكيد فعلي.</p></details>
-    <details class="faq"><summary>كيف يتم الدفع في الموقع الحقيقي؟</summary><p>يُحدد حسب نشاطك: دفع عند الحضور، تحويل، أو محفظة إلكترونية. النموذج لا يحتوي أي بوابة دفع.</p></details>
-    <details class="faq"><summary>هل يمكن ربط الحجز بالتقويم؟</summary><p>نعم، في الموقع النهائي يمكن ربط المواعيد بتقويمك لتظهر المتاحة والمحجوزة تلقائيًا.</p></details>
-    <details class="faq"><summary>هل الصفحة تعمل على الموبايل؟</summary><p>نعم، التصميم متوافق مع الموبايل والكمبيوتر، ونفس النموذج يتظبط باسمك وخدماتك وأسعارك.</p></details>
-  </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="cta-band">
-      <div>
-        <h2>عندك خدمة تحتاج حجز منظم؟</h2>
-        <p>نفس النموذج يتظبط باسمك وخدماتك ومواعيدك — صفحة واحدة سريعة وواضحة.</p>
-      </div>
-      <button class="btn btn-gold" data-demo>اطلب النموذج لنشاطك</button>
-    </div>
-  </div>
-</section>
-
-<footer class="site">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <div class="foot-logo"><span class="mark">B3</span><span style="color:#fff;font-weight:800">Etlaweb</span></div>
-        <p style="font-size:13.5px;max-width:34ch">نموذج موقع خدمات وحجز من Etlaweb. كل الأسماء والأسعار والمواعيد في هذه الصفحة وهمية.</p>
-        <div class="demo-flag" style="margin-top:16px">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-          نموذج تجريبي للعرض فقط
+      <form id="bookForm" onsubmit="return false">
+        <div class="field">
+          <label for="svc">الخدمة</label>
+          <select id="svc">
+            <option data-p="300" data-d="30 دقيقة">استشارة أعمال — 300 جنيه</option>
+            <option data-p="750" data-d="ساعة">مراجعة مستندات — 750 جنيه</option>
+            <option data-p="1200" data-d="زيارة">تأسيس نشاط — 1,200 جنيه</option>
+            <option data-p="500" data-d="45 دقيقة">استشارة تسويق — 500 جنيه</option>
+          </select>
         </div>
+        <div class="field">
+          <label>اليوم</label>
+          <div class="days" id="days"></div>
+        </div>
+        <div class="field">
+          <label>الوقت</label>
+          <div class="slots" id="slots"></div>
+        </div>
+        <div class="field">
+          <label for="nm">الاسم</label>
+          <input id="nm" type="text" placeholder="اكتب اسمك (نموذج فقط)">
+        </div>
+        <button class="btn btn-p" id="go">تأكيد الحجز</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="faq">
+      <div class="side">
+        <h2>أسئلة قبل الحجز</h2>
+        <p>إجابات جاهزة توفر وقت المكالمات المتكررة. النموذج نفسه لا يحتوي أي وسيلة تواصل.</p>
       </div>
       <div>
-        <h4>الصفحة</h4>
-        <ul><li><a href="#services">الخدمات</a></li><li><a href="#booking">الحجز</a></li><li><a href="#how">كيف يعمل</a></li><li><a href="#faq">أسئلة شائعة</a></li></ul>
-      </div>
-      <div>
-        <h4>الخدمات</h4>
-        <ul><li><a href="#services">تأسيس نشاط</a></li><li><a href="#services">مراجعة مستندات</a></li><li><a href="#services">استشارة أعمال</a></li><li><a href="#services">استشارة تسويق</a></li></ul>
-      </div>
-      <div>
-        <h4>الحجز</h4>
-        <p style="font-size:13.5px;margin-bottom:14px">زر الحجز في الموقع الحقيقي يوصل لنموذج حجز أو واتساب. هنا شكلي فقط.</p>
-        <a class="btn btn-gold" href="#booking" style="padding:10px 18px;font-size:13.5px">احجز موعد</a>
+        <details class="q" open><summary>هل الحجز في هذه الصفحة حقيقي؟</summary><p>لا. صفحة نموذج للعرض فقط من Etlaweb: الحجز شكلي ولا يُرسل أي بيانات.</p></details>
+        <details class="q"><summary>كيف يتم الدفع في الموقع الحقيقي؟</summary><p>يُحدد حسب نشاطك: دفع عند الحضور أو تحويل أو محفظة. النموذج لا يحتوي بوابة دفع.</p></details>
+        <details class="q"><summary>هل يمكن ربط الحجز بالتقويم؟</summary><p>نعم، في الموقع النهائي تظهر المواعيد المتاحة والمحجوزة تلقائيًا من تقويمك.</p></details>
+        <details class="q"><summary>هل التصميم يعمل على الموبايل؟</summary><p>نعم، نفس الصفحة تتظبط على الموبايل والكمبيوتر، وتُخصص باسمك وخدماتك.</p></details>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 Etlaweb — نموذج تجريبي. لا يوجد في هذه الصفحة أي بيانات تواصل.</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>مسار</b>
+        <p>نموذج موقع خدمات من Etlaweb. كل الأسماء والأسعار والمواعيد وهمية، ولا يوجد في الصفحة أي بيانات تواصل.</p>
+      </div>
+      <div>
+        <b>الصفحة</b>
+        <ul>
+          <li><a href="#services">الخدمات</a></li>
+          <li><a href="#how">طريقة العمل</a></li>
+          <li><a href="#book">الحجز</a></li>
+          <li><a href="#faq">أسئلة</a></li>
+        </ul>
+      </div>
+      <div>
+        <b>الحجز</b>
+        <p style="margin-bottom:14px">في الموقع الحقيقي يوصل الزر لمواعيدك الفعلية.</p>
+        <a class="btn btn-o" href="#book" style="padding:11px 20px;font-size:13px">احجز موعد</a>
+      </div>
+    </div>
+    <div class="end">
+      <span>© 2026 Etlaweb — نموذج تجريبي للعرض فقط</span>
       <span>تصميم وتنفيذ: Etlaweb</span>
     </div>
   </div>
 </footer>
 
-<div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+<div class="modal" id="demoModal" role="dialog" aria-modal="true">
   <div class="box">
-    <div class="ico" id="modalIco"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div>
-    <h3 id="demoTitle">نموذج تجريبي للعرض فقط</h3>
-    <div class="sum" id="modalSum" style="display:none"></div>
-    <p id="modalText">الحجز والتواصل في هذه الصفحة شكليان، ولا يتم إرسال أي بيانات. في الموقع النهائي يتصل الحجز بمواعيدك الحقيقية.</p>
-    <button class="btn btn-navy" id="closeModal">تمام</button>
+    <div class="ic"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div>
+    <h3 id="mTitle">نموذج تجريبي للعرض فقط</h3>
+    <div class="sum" id="mSum"></div>
+    <p id="mText">أزرار الحجز والتواصل شكلية، ولا تُرسل أي بيانات. في الموقع النهائي يتصل الحجز بمواعيدك الحقيقية.</p>
+    <button class="btn btn-p" id="closeModal">تمام</button>
   </div>
 </div>
 
 <script>
 (function(){
-  var AR_DAYS = ['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
-  var AR_MON = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-
-  var daysEl = document.getElementById('days');
-  var slotsEl = document.getElementById('slots');
-  var state = { day:null, slot:null };
-
-  // build next 7 days starting today
-  var base = new Date();
-  var days = [];
+  var D=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+  var M=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  var st={day:null,slot:null};
+  var daysEl=document.getElementById('days'), slotsEl=document.getElementById('slots');
+  var base=new Date();
   for(var i=0;i<7;i++){
-    var d = new Date(base.getFullYear(), base.getMonth(), base.getDate()+i);
-    days.push(d);
-  }
-  days.forEach(function(d, i){
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'day' + (i===0?' sel':'');
-    b.innerHTML = '<b>' + (i===0 ? 'اليوم' : AR_DAYS[d.getDay()]) + '</b><span>' + d.getDate() + ' ' + AR_MON[d.getMonth()] + '</span>';
-    b.dataset.label = AR_DAYS[d.getDay()] + ' ' + d.getDate() + ' ' + AR_MON[d.getMonth()];
-    b.addEventListener('click', function(){
-      [].forEach.call(daysEl.children, function(c){ c.classList.remove('sel'); });
-      b.classList.add('sel');
-      state.day = b.dataset.label;
+    var d=new Date(base.getFullYear(),base.getMonth(),base.getDate()+i);
+    var b=document.createElement('button');
+    b.type='button'; b.className='day'+(i===0?' on':'');
+    b.innerHTML='<b>'+(i===0?'اليوم':D[d.getDay()])+'</b><span>'+d.getDate()+' '+M[d.getMonth()]+'</span>';
+    b.dataset.label=D[d.getDay()]+' '+d.getDate()+' '+M[d.getMonth()];
+    b.addEventListener('click',function(){
+      [].forEach.call(daysEl.children,function(x){x.classList.remove('on');});
+      this.classList.add('on'); st.day=this.dataset.label;
     });
     daysEl.appendChild(b);
-    if(i===0) state.day = b.dataset.label;
-  });
-
-  var times = ['10:00 ص','11:00 ص','12:00 م','1:00 م','2:00 م','4:00 م','5:00 م','6:00 م','7:00 م'];
-  var busy = [2, 5]; // slots shown as taken
-  times.forEach(function(t, i){
-    var b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'slot' + (busy.indexOf(i) > -1 ? ' off' : '');
-    b.textContent = t;
-    if(busy.indexOf(i) === -1){
-      b.addEventListener('click', function(){
-        [].forEach.call(slotsEl.children, function(c){ c.classList.remove('sel'); });
-        b.classList.add('sel');
-        state.slot = t;
+    if(i===0) st.day=b.dataset.label;
+  }
+  var T=['10:00 ص','11:00 ص','12:00 م','1:00 م','2:00 م','4:00 م','5:00 م','6:00 م'];
+  var busy=[1,5];
+  T.forEach(function(t,i){
+    var b=document.createElement('button');
+    b.type='button'; b.className='slot'+(busy.indexOf(i)>-1?' off':'');
+    b.textContent=t;
+    if(busy.indexOf(i)===-1){
+      b.addEventListener('click',function(){
+        [].forEach.call(slotsEl.children,function(x){x.classList.remove('on');});
+        this.classList.add('on'); st.slot=t;
       });
     }
     slotsEl.appendChild(b);
   });
 
-  // service buttons prefill the select
-  document.addEventListener('click', function(e){
-    var p = e.target.closest('[data-pick]');
+  document.addEventListener('click',function(e){
+    var p=e.target.closest('[data-pick]');
     if(p){
-      var label = p.dataset.pick;
-      var sel = document.getElementById('svcSel');
-      [].forEach.call(sel.options, function(o, i){
-        if(o.textContent.indexOf(label.split(' — ')[0]) > -1) sel.selectedIndex = i;
-      });
-      document.getElementById('booking').scrollIntoView({behavior:'smooth', block:'center'});
+      var sel=document.getElementById('svc');
+      [].forEach.call(sel.options,function(o,k){ if(o.textContent.indexOf(p.dataset.pick)>-1) sel.selectedIndex=k; });
+      document.getElementById('book').scrollIntoView({behavior:'smooth',block:'center'});
     }
   });
 
-  // confirm
-  var modal = document.getElementById('demoModal');
-  var sum = document.getElementById('modalSum');
-  var title = document.getElementById('demoTitle');
-  var text = document.getElementById('modalText');
-
-  document.getElementById('confirmBtn').addEventListener('click', function(){
-    var sel = document.getElementById('svcSel');
-    var opt = sel.options[sel.selectedIndex];
-    var name = document.getElementById('nameIn').value.trim();
-    title.textContent = 'نموذج تجريبي — لم يتم أي حجز';
-    text.textContent = 'هذه الصفحة للعرض فقط، ولا يوجد حجز حقيقي ولا إرسال بيانات. في الموقع النهائي يصل الحجز لمواعيدك ويُرسل تأكيد للعميل.';
-    sum.style.display = 'block';
-    sum.innerHTML =
-      '<div>الخدمة: <b>' + opt.textContent + '</b></div>' +
-      '<div>السعر: <b>' + Number(opt.dataset.price).toLocaleString('en-US') + ' جنيه</b> · المدة: <b>' + opt.dataset.dur + '</b></div>' +
-      '<div>اليوم: <b>' + (state.day || 'لم يُحدد') + '</b> · الوقت: <b>' + (state.slot || 'لم يُحدد') + '</b></div>' +
-      '<div>الاسم: <b>' + (name || 'لم يُكتب') + '</b></div>';
-    modal.classList.add('open');
+  var modal=document.getElementById('demoModal');
+  document.getElementById('go').addEventListener('click',function(){
+    var sel=document.getElementById('svc'), o=sel.options[sel.selectedIndex];
+    var nm=document.getElementById('nm').value.trim();
+    document.getElementById('mTitle').textContent='نموذج تجريبي — لم يتم أي حجز';
+    document.getElementById('mText').textContent='هذه الصفحة للعرض فقط، ولا يوجد حجز حقيقي ولا إرسال بيانات.';
+    var s=document.getElementById('mSum'); s.style.display='block';
+    s.innerHTML='<div>الخدمة: <b>'+o.textContent+'</b></div>'+
+      '<div>المدة: <b>'+o.dataset.d+'</b></div>'+
+      '<div>اليوم: <b>'+(st.day||'لم يُحدد')+'</b> · الوقت: <b>'+(st.slot||'لم يُحدد')+'</b></div>'+
+      '<div>الاسم: <b>'+(nm||'لم يُكتب')+'</b></div>';
+    modal.classList.add('on');
   });
-
-  document.addEventListener('click', function(e){
-    var t = e.target.closest('[data-demo]');
-    if(t){
+  document.addEventListener('click',function(e){
+    if(e.target.closest('[data-demo]')){
       e.preventDefault();
-      title.textContent = 'نموذج تجريبي للعرض فقط';
-      text.textContent = 'أزرار الحجز والتواصل في هذه الصفحة شكلية. في الموقع النهائي يتحدد زر التواصل على الوسيلة اللي تختارها.';
-      sum.style.display = 'none';
-      modal.classList.add('open');
+      document.getElementById('mTitle').textContent='نموذج تجريبي للعرض فقط';
+      document.getElementById('mText').textContent='أزرار الحجز والتواصل شكلية، ولا تُرسل أي بيانات.';
+      document.getElementById('mSum').style.display='none';
+      modal.classList.add('on');
     }
   });
-  document.getElementById('closeModal').addEventListener('click', function(){ modal.classList.remove('open'); });
-  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
-  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+  document.getElementById('closeModal').addEventListener('click',function(){modal.classList.remove('on');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('on');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')modal.classList.remove('on');});
 })();
 </script>
 </body>
