@@ -34,6 +34,17 @@ p{margin:0}
 .brand small{font-size:10.5px;color:var(--muted);letter-spacing:1.6px;font-weight:600}
 .head nav{margin-inline-start:auto;display:flex;gap:26px;font-size:13.5px;font-weight:600;color:#C6CEDC}
 .head nav a:hover{color:var(--gold)}
+.fb{width:40px;height:40px;border-radius:50%;border:1px solid rgba(243,241,234,.28);display:grid;place-items:center;color:#F3F1EA;transition:.18s}
+.fb svg{width:18px;height:18px}
+.fb:hover{border-color:var(--gold);color:var(--gold)}
+.follow{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.07)}
+.follow-in{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:26px 0}
+.follow .ftxt h3{font-size:17px;font-weight:700}
+.follow .ftxt p{font-size:13px;font-weight:300;color:#B9C3D2;margin-top:4px}
+.follow .btn{padding:12px 22px;font-size:13.5px}
+.soc{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:#C6CEDC}
+.soc svg{width:15px;height:15px}
+.soc:hover{color:var(--gold)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--gold);color:#0B1B33;border:0;border-radius:9px;padding:14px 26px;font-weight:700;font-size:14.5px;cursor:pointer;transition:.18s}
 .btn:hover{background:var(--gold-l)}
 .btn svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.9}
@@ -137,8 +148,12 @@ footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
 }
 @media(max-width:720px){
   .head nav{display:none}
-  .head .row{min-height:68px;gap:10px}
-  .head .btn{margin-inline-start:auto}
+  .head .row{min-height:68px;gap:8px}
+  .head .fb{margin-inline-start:auto;width:36px;height:36px}
+  .head .btn{padding:9px 14px;font-size:12.5px}
+  .head .btn svg{display:none}
+  .follow-in{padding:22px 0}
+  .follow .btn{width:100%}
   .hero{padding:44px 0 40px}
   .hero h1{font-size:31px;margin-top:18px}
   .hero .sub{font-size:15px}
@@ -174,7 +189,10 @@ footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
       <a href="#work">نماذج شغلنا</a>
       <a href="#how">طريقة العمل</a>
     </nav>
-    <a class="btn" href="https://m.me/etlaweb" target="_blank" rel="noopener">
+    <a class="fb" href="https://www.facebook.com/etlaweb" target="_blank" rel="noopener" aria-label="صفحتنا على فيسبوك" title="صفحتنا على فيسبوك">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 8.5h2.2V5.6c-.4-.05-1.6-.16-3-.16-2.9 0-4.9 1.8-4.9 5v2.8H6.1v3.2h2.7V24h3.4v-7.6h2.7l.4-3.2h-3.1v-2.4c0-.9.3-1.5 1.3-1.5Z"/></svg>
+    </a>
+    <a class="btn" href="https://m.me/61598327752944" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
       راسلنا على ميسنجر
     </a>
@@ -193,7 +211,7 @@ footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
         <div class="fact"><b>سنة</b><span>استضافة مجانية</span></div>
       </div>
       <div class="hero-cta">
-        <a class="btn" href="https://m.me/etlaweb" target="_blank" rel="noopener">
+        <a class="btn" href="https://m.me/61598327752944" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
           راسلنا على ميسنجر
         </a>
@@ -341,18 +359,37 @@ footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
   <div class="wrap">
     <h2>موقعك يبدأ برسالة واحدة</h2>
     <p>ابعتلنا اسم نشاطك وإيه اللي بيقدمه، وترد عليك بكل تفاصيل الباقة والخطوات.</p>
-    <a class="btn" href="https://m.me/etlaweb" target="_blank" rel="noopener">
+    <a class="btn" href="https://m.me/61598327752944" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
       راسلنا على ميسنجر
     </a>
   </div>
 </div>
 
+<section class="follow">
+  <div class="wrap">
+    <div class="follow-in">
+      <div class="ftxt">
+        <h3>تابعنا على فيسبوك</h3>
+        <p>بننشر آخر النماذج والعروض على صفحتنا.</p>
+      </div>
+      <a class="btn" href="https://www.facebook.com/etlaweb" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M14.5 8.5h2.2V5.6c-.4-.05-1.6-.16-3-.16-2.9 0-4.9 1.8-4.9 5v2.8H6.1v3.2h2.7V24h3.4v-7.6h2.7l.4-3.2h-3.1v-2.4c0-.9.3-1.5 1.3-1.5Z"/></svg>
+        افتح صفحتنا على فيسبوك
+      </a>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap row">
     <a class="brand" href="/">
       <span class="wm"><span>Be</span><i>3</i><span>Web</span></span>
       <small>مواقع تعريفية</small>
+    </a>
+    <a class="soc" href="https://www.facebook.com/etlaweb" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.5 8.5h2.2V5.6c-.4-.05-1.6-.16-3-.16-2.9 0-4.9 1.8-4.9 5v2.8H6.1v3.2h2.7V24h3.4v-7.6h2.7l.4-3.2h-3.1v-2.4c0-.9.3-1.5 1.3-1.5Z"/></svg>
+      صفحتنا على فيسبوك
     </a>
     <small>© 2026 Etlaweb — مواقع تعريفية للأنشطة التجارية</small>
   </div>
