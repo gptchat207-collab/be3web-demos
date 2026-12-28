@@ -122,6 +122,24 @@ h2{font-size:36px;margin-top:12px}
 .work .meta em{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--gold);margin-top:12px}
 .work .meta em svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
+/* work groups */
+.grp{margin-top:40px}
+.grp + .grp{margin-top:24px}
+.ghead{display:flex;align-items:center;gap:14px}
+.ghead .gic{width:44px;height:44px;flex:0 0 44px;border-radius:12px;border:1px solid var(--line);background:rgba(201,162,77,.1);display:grid;place-items:center}
+.ghead .gic svg{width:21px;height:21px;stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ghead h3{font-size:20px;font-weight:800}
+.ghead p{font-size:13px;font-weight:300;color:#B9C3D2;margin-top:1px}
+.grp .work{margin-top:20px}
+.grp.people{background:rgba(201,162,77,.06);border:1px solid var(--line);border-radius:18px;padding:24px 24px 26px}
+.grp.people .gic{background:rgba(201,162,77,.18);border-color:rgba(201,162,77,.5)}
+.work-people{grid-template-columns:1fr}
+.work-people a{display:grid;grid-template-columns:300px 1fr;align-items:stretch}
+.work-people .thumb{height:auto;min-height:178px}
+.work-people .meta{padding:22px 26px;display:flex;flex-direction:column;justify-content:center}
+.work-people .meta b{font-size:19px}
+.work-people .meta span{font-size:13.5px}
+
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
 .step{border-top:2px solid var(--gold);padding-top:20px}
@@ -143,6 +161,11 @@ footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
 @media(max-width:960px){
   .hero .grid{grid-template-columns:1fr;gap:36px}
   .cards,.work,.steps{grid-template-columns:1fr}
+  .grp.people{padding:20px 18px 22px}
+  .ghead h3{font-size:18px}
+  .work-people a{grid-template-columns:1fr}
+  .work-people .thumb{height:150px;min-height:0}
+  .work-people .meta{padding:18px 20px 20px}
   .price-box{grid-template-columns:1fr}
   .hero h1{font-size:42px}
 }
@@ -285,48 +308,84 @@ footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
 <section id="work" class="band">
   <div class="wrap">
     <div class="label">نماذج شغلنا</div>
-    <h2>ثلاثة نماذج تقدر تفتحها دلوقتي</h2>
-    <p class="lead">كل نموذج لنشاط مختلف، وبتصميم مستقل تمامًا. افتح أي واحد منهم من الموبايل وشوف الشكل الحقيقي.</p>
-    <div class="work">
-      <a href="/clinic" target="_blank" rel="noopener">
-        <span class="thumb" style="background:#F5FBFD">
-          <span class="bar" style="background:#0E7490"></span>
-          <span class="blk" style="background:#E7F4F8;inset-inline-start:18px;top:46px;width:44%;height:52px"></span>
-          <span class="blk" style="background:#0E7490;opacity:.9;inset-inline-start:18px;top:110px;width:26%;height:16px"></span>
-          <span class="blk" style="background:#DFECF1;inset-inline-end:18px;top:52px;width:28%;height:74px;border-radius:50%"></span>
-        </span>
-        <span class="meta">
-          <b>عيادة</b>
-          <span>نموذج موقع لعيادة — تخصصات وأطباء ومواعيد</span>
-          <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
-        </span>
-      </a>
-      <a href="/store" target="_blank" rel="noopener">
-        <span class="thumb" style="background:#FFFFFF">
-          <span class="bar" style="background:#1A237E"></span>
-          <span class="blk" style="background:#EDEFFA;inset-inline:18px;top:40px;height:34px"></span>
-          <span class="blk" style="background:#1A237E;opacity:.85;inset-inline-start:18px;top:88px;width:34%;height:38px"></span>
-          <span class="blk" style="background:#E6E8F4;inset-inline-end:18px;top:88px;width:40%;height:38px"></span>
-        </span>
-        <span class="meta">
-          <b>متجر</b>
-          <span>نموذج متجر إلكتروني — أقسام ومنتجات بأسعار</span>
-          <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
-        </span>
-      </a>
-      <a href="/booking" target="_blank" rel="noopener">
-        <span class="thumb" style="background:#FBF7F1">
-          <span class="bar" style="background:#2E2A24"></span>
-          <span class="blk" style="background:#2E2A24;opacity:.85;inset-inline-start:18px;top:48px;width:56%;height:14px"></span>
-          <span class="blk" style="background:#2E2A24;opacity:.7;inset-inline-start:18px;top:70px;width:40%;height:14px"></span>
-          <span class="blk" style="background:#C9A24D;opacity:.55;inset-inline-start:18px;top:100px;width:24%;height:14px"></span>
-        </span>
-        <span class="meta">
-          <b>خدمات</b>
-          <span>نموذج صفحة خدمات — قائمة أسعار وخطوات</span>
-          <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
-        </span>
-      </a>
+    <h2>أربعة نماذج تقدر تفتحها دلوقتي</h2>
+    <p class="lead">كل نموذج بتصميم مستقل تمامًا، لنشاط تجاري أو لشخص. افتح أي واحد منهم من الموبايل وشوف الشكل الحقيقي.</p>
+
+    <div class="grp">
+      <div class="ghead">
+        <span class="gic"><svg viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg></span>
+        <div>
+          <h3>نماذج الأنشطة</h3>
+          <p>عيادة، متجر، أو صفحة خدمات — موقع يعرّف العميل بشغل المكان.</p>
+        </div>
+      </div>
+      <div class="work">
+        <a href="/clinic" target="_blank" rel="noopener">
+          <span class="thumb" style="background:#F5FBFD">
+            <span class="bar" style="background:#0E7490"></span>
+            <span class="blk" style="background:#E7F4F8;inset-inline-start:18px;top:46px;width:44%;height:52px"></span>
+            <span class="blk" style="background:#0E7490;opacity:.9;inset-inline-start:18px;top:110px;width:26%;height:16px"></span>
+            <span class="blk" style="background:#DFECF1;inset-inline-end:18px;top:52px;width:28%;height:74px;border-radius:50%"></span>
+          </span>
+          <span class="meta">
+            <b>عيادة</b>
+            <span>نموذج موقع لعيادة — تخصصات وأطباء ومواعيد</span>
+            <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+          </span>
+        </a>
+        <a href="/store" target="_blank" rel="noopener">
+          <span class="thumb" style="background:#FFFFFF">
+            <span class="bar" style="background:#1A237E"></span>
+            <span class="blk" style="background:#EDEFFA;inset-inline:18px;top:40px;height:34px"></span>
+            <span class="blk" style="background:#1A237E;opacity:.85;inset-inline-start:18px;top:88px;width:34%;height:38px"></span>
+            <span class="blk" style="background:#E6E8F4;inset-inline-end:18px;top:88px;width:40%;height:38px"></span>
+          </span>
+          <span class="meta">
+            <b>متجر</b>
+            <span>نموذج متجر إلكتروني — أقسام ومنتجات بأسعار</span>
+            <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+          </span>
+        </a>
+        <a href="/booking" target="_blank" rel="noopener">
+          <span class="thumb" style="background:#FBF7F1">
+            <span class="bar" style="background:#2E2A24"></span>
+            <span class="blk" style="background:#2E2A24;opacity:.85;inset-inline-start:18px;top:48px;width:56%;height:14px"></span>
+            <span class="blk" style="background:#2E2A24;opacity:.7;inset-inline-start:18px;top:70px;width:40%;height:14px"></span>
+            <span class="blk" style="background:#C9A24D;opacity:.55;inset-inline-start:18px;top:100px;width:24%;height:14px"></span>
+          </span>
+          <span class="meta">
+            <b>خدمات</b>
+            <span>نموذج صفحة خدمات — قائمة أسعار وخطوات</span>
+            <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <div class="grp people">
+      <div class="ghead">
+        <span class="gic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></span>
+        <div>
+          <h3>نماذج الأشخاص</h3>
+          <p>للمدرّس، المدرّب، المحاسب، أو الفريلانسر — صفحة شخصية باسمك وشغلك.</p>
+        </div>
+      </div>
+      <div class="work work-people">
+        <a href="/profile" target="_blank" rel="noopener">
+          <span class="thumb" style="background:#FBFAF6">
+            <span class="bar" style="background:#3E4A2A"></span>
+            <span class="blk" style="background:#E4E0D2;inset-inline-start:26px;top:54px;width:62px;height:62px;border-radius:50%"></span>
+            <span class="blk" style="background:#3E4A2A;opacity:.9;inset-inline-start:26px;top:128px;width:44%;height:13px"></span>
+            <span class="blk" style="background:#CFC9B6;inset-inline-start:26px;top:151px;width:30%;height:10px"></span>
+            <span class="blk" style="background:#3E4A2A;opacity:.8;inset-inline-end:26px;top:56px;width:34%;height:104px;border-radius:8px"></span>
+          </span>
+          <span class="meta">
+            <b>صفحة شخص</b>
+            <span>نموذج صفحة شخصية — نبذة، خدمات بأسعار، خبرات وشهادات</span>
+            <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+          </span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
