@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etlaweb — مواقع تعريفية للأنشطة التجارية</title>
+<meta name="description" content="Etlaweb: موقع تعريفي خاص لنشاطك التجاري، تصميم خاص ودومين واستضافة، التسليم في يومين عمل.">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1B33'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23C9A24D'%3EB3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1B33; --navy-2:#122545; --navy-3:#0A1729;
+  --gold:#C9A24D; --gold-l:#E4C87F; --gold-dim:#8C7134;
+  --paper:#F7F5EF; --muted:#A8B4C6; --line:rgba(201,162,77,.28);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--navy);color:#F3F1EA;font-family:'Cairo',system-ui,Tahoma,sans-serif;line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+h1,h2,h3{margin:0;line-height:1.4;font-weight:800;letter-spacing:-.3px}
+p{margin:0}
+
+/* head */
+.head{position:sticky;top:0;z-index:40;background:rgba(11,27,51,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head .row{display:flex;align-items:center;gap:22px;min-height:80px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mk{width:42px;height:42px;border-radius:11px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:Georgia,serif;font-size:17px;font-weight:700;letter-spacing:.5px}
+.brand .txt{display:flex;flex-direction:column;line-height:1.3}
+.brand b{font-size:21px;font-weight:800;letter-spacing:.2px;color:#F3F1EA}
+.brand small{font-size:10.5px;color:var(--gold);letter-spacing:1.6px;font-weight:600}
+.head nav{margin-inline-start:auto;display:flex;gap:26px;font-size:13.5px;font-weight:600;color:#C6CEDC}
+.head nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--gold);color:#0B1B33;border:0;border-radius:9px;padding:14px 26px;font-weight:700;font-size:14.5px;cursor:pointer;transition:.18s}
+.btn:hover{background:var(--gold-l)}
+.btn svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.9}
+.btn.ghost{background:transparent;color:#F3F1EA;border:1.5px solid rgba(243,241,234,.3)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold);background:transparent}
+.head .btn{padding:10px 20px;font-size:13px}
+
+/* hero */
+.hero{padding:78px 0 64px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset-inline-start:-120px;top:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,77,.18),transparent 65%)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:600;letter-spacing:1.4px;color:var(--gold);border:1px solid var(--line);border-radius:999px;padding:6px 15px}
+.kicker i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:block}
+.hero h1{font-size:56px;margin-top:22px;line-height:1.3}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub{font-size:17px;font-weight:300;color:#C6CEDC;margin-top:20px;max-width:520px;line-height:2}
+.facts{display:flex;gap:0;margin-top:30px;flex-wrap:wrap}
+.fact{padding-inline-end:26px;margin-inline-end:26px;border-inline-end:1px solid rgba(201,162,77,.3)}
+.fact:last-child{border:0;margin:0;padding:0}
+.fact b{display:block;font-size:26px;font-weight:800;color:#fff;line-height:1.35}
+.fact b small{font-size:13px;font-weight:600;color:var(--gold);margin-inline-start:4px}
+.fact span{font-size:12px;color:var(--muted);font-weight:600}
+.hero-cta{display:flex;gap:12px;margin-top:32px;flex-wrap:wrap}
+/* hero card */
+.panel{background:var(--navy-2);border:1px solid var(--line);border-radius:20px;padding:26px}
+.panel .top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:16px;border-bottom:1px solid rgba(201,162,77,.2)}
+.panel .top b{font-size:14px;font-weight:700}
+.panel .top span{font-size:11px;color:var(--gold);font-weight:600;letter-spacing:.6px}
+.panel ul{list-style:none;margin:6px 0 0;padding:0}
+.panel li{display:flex;gap:11px;align-items:flex-start;padding:11px 0;font-size:14px;font-weight:300;color:#D7DDE8;border-bottom:1px dashed rgba(255,255,255,.08)}
+.panel li:last-child{border:0}
+.panel li svg{width:18px;height:18px;flex:0 0 18px;margin-top:5px;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.panel .foot{margin-top:14px;font-size:11.5px;color:var(--muted);font-weight:600}
+
+/* sections */
+section{padding:72px 0}
+.band{background:var(--navy-3)}
+.label{display:flex;align-items:center;gap:12px;font-size:11.5px;font-weight:600;letter-spacing:1.6px;color:var(--gold)}
+.label::before{content:"";width:26px;height:1.5px;background:var(--gold);display:block}
+h2{font-size:36px;margin-top:12px}
+.lead{font-size:16.5px;font-weight:300;color:#BFC8D7;margin-top:12px;max-width:640px}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.card{background:var(--navy-2);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:28px 24px;transition:.18s}
+.card:hover{border-color:var(--line);transform:translateY(-2px)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:rgba(201,162,77,.13);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:18px}
+.card p{font-size:14px;font-weight:300;color:#B9C3D2;margin-top:9px;line-height:1.95}
+
+/* price */
+.price-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;margin-top:38px;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.price-box .left{background:var(--navy-2);padding:38px 32px}
+.price-box .left .amt{font-size:58px;font-weight:800;color:#fff;line-height:1.2;letter-spacing:-1px}
+.price-box .left .amt small{font-size:16px;font-weight:600;color:var(--gold);margin-inline-start:8px}
+.price-box .left .one{font-size:13.5px;color:var(--muted);margin-top:6px;font-weight:600}
+.price-box .left .del{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.09);font-size:14px;color:#D7DDE8;font-weight:300}
+.price-box .left .del b{color:var(--gold);font-weight:700}
+.price-box .right{padding:34px 32px;background:rgba(201,162,77,.05)}
+.price-box .right h3{font-size:15px;color:var(--gold);letter-spacing:.6px;font-weight:700}
+.inc{list-style:none;margin:14px 0 0;padding:0}
+.inc li{display:flex;gap:11px;align-items:flex-start;padding:9px 0;font-size:14.5px;font-weight:300;color:#DCE2EB}
+.inc li svg{width:17px;height:17px;flex:0 0 17px;margin-top:6px;stroke:var(--gold);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.work a{display:block;background:var(--navy-2);border:1px solid rgba(255,255,255,.07);border-radius:16px;overflow:hidden;transition:.2s}
+.work a:hover{border-color:var(--gold);transform:translateY(-3px)}
+.work .thumb{height:150px;position:relative;overflow:hidden;display:block}
+.work .thumb .bar{position:absolute;inset-inline:0;top:0;height:26px}
+.work .thumb .blk{position:absolute;border-radius:5px}
+.work .meta{padding:18px 20px 20px}
+.work .meta b{display:block;font-size:16px;font-weight:700}
+.work .meta span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;font-weight:300}
+.work .meta em{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--gold);margin-top:12px}
+.work .meta em svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+.step{border-top:2px solid var(--gold);padding-top:20px}
+.step b{font-size:13px;color:var(--gold);font-weight:700;letter-spacing:1px}
+.step h3{font-size:18px;margin-top:8px}
+.step p{font-size:14px;font-weight:300;color:#B9C3D2;margin-top:8px;line-height:1.95}
+
+/* cta */
+.cta{background:linear-gradient(120deg,#122545,#0B1B33);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:70px 0;text-align:center}
+.cta h2{font-size:38px}
+.cta p{font-size:16px;font-weight:300;color:#C6CEDC;margin-top:14px}
+.cta .btn{margin-top:28px;padding:16px 34px;font-size:15.5px}
+
+footer{padding:44px 0 40px}
+footer .row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .brand .mk{width:34px;height:34px;font-size:13px;border-radius:9px}
+footer .brand b{font-size:16px}
+footer small{font-size:11.5px;color:#8A96A8;font-weight:600}
+
+@media(max-width:960px){
+  .hero .grid{grid-template-columns:1fr;gap:36px}
+  .cards,.work,.steps{grid-template-columns:1fr}
+  .price-box{grid-template-columns:1fr}
+  .hero h1{font-size:42px}
+}
+@media(max-width:720px){
+  .head nav{display:none}
+  .head .row{min-height:68px;gap:10px}
+  .head .btn{margin-inline-start:auto}
+  .hero{padding:44px 0 40px}
+  .hero h1{font-size:31px;margin-top:18px}
+  .hero .sub{font-size:15px}
+  .facts{margin-top:24px;gap:0}
+  .fact{padding-inline-end:14px;margin-inline-end:14px}
+  .fact b{font-size:21px}
+  .fact span{font-size:10.5px}
+  .hero-cta{flex-direction:column}
+  .hero-cta .btn{width:100%}
+  section{padding:48px 0}
+  h2{font-size:26px}
+  .lead{font-size:15px}
+  .price-box .left,.price-box .right{padding:26px 20px}
+  .price-box .left .amt{font-size:44px}
+  .cta{padding:50px 0}
+  .cta h2{font-size:26px}
+  .cta p{font-size:14.5px}
+  .cta .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <div class="wrap row">
+    <a class="brand" href="/">
+      <span class="mk">B3</span>
+      <span class="txt"><b>Etlaweb</b><small>مواقع تعريفية</small></span>
+    </a>
+    <nav>
+      <a href="#what">إيه بنعمل</a>
+      <a href="#offer">العرض</a>
+      <a href="#work">نماذج شغلنا</a>
+      <a href="#how">طريقة العمل</a>
+    </nav>
+    <a class="btn" href="https://m.me/etlaweb" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
+      راسلنا على ميسنجر
+    </a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="kicker"><i></i>مواقع تعريفية للأنشطة التجارية</span>
+      <h1>موقع تعريفي <em>خاص بنشاطك</em> جاهز في يومين عمل</h1>
+      <p class="sub">بنعمل صفحة واحدة بتحكي عن شغلك: خدماتك، أسعارك، صورك، وطريقة التواصل معاك — بتصميم خاص بمكانك، ودومين باسمه، ومفيش أي حاجة تقنية تتشغّل بيها.</p>
+      <div class="facts">
+        <div class="fact"><b>١٥٠٠<small>ج.م</small></b><span>سعر ثابت</span></div>
+        <div class="fact"><b>يومين</b><span>مدة التسليم</span></div>
+        <div class="fact"><b>سنة</b><span>استضافة مجانية</span></div>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="https://m.me/etlaweb" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
+          راسلنا على ميسنجر
+        </a>
+        <a class="btn ghost" href="#work">شوف نماذج شغلنا</a>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="top"><b>اللي بتستلمه مقابل ١٥٠٠ جنيه</b><span>باقة واحدة</span></div>
+      <ul>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>تصميم خاص بنشاطك، مش قالب جاهز</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>دومين باسم المكان + استضافة السنة الأولى</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>تعديلات مجانية طول الشهر الأول</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>صفحة سريعة ومظبوطة على الموبايل</li>
+        <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>تسليم في يومين عمل من استلام المحتوى</li>
+      </ul>
+      <div class="foot">السعر شامل كل ما سبق — من غير أي رسوم إضافية.</div>
+    </div>
+  </div>
+</div>
+
+<section id="what" class="band">
+  <div class="wrap">
+    <div class="label">إيه بنعمل</div>
+    <h2>موقع تعريفي واحد… بيعمل شغل صفحة كاملة</h2>
+    <p class="lead">مش متجر ولا نظام حجز. صفحة تعريفية واضحة بتخلي اللي بيدور على شغلك يلاقي كل حاجة في مكان واحد ويوصلك بسهولة.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h6"/></svg></div>
+        <h3>تعريف بالنشاط</h3>
+        <p>اسم المكان، إيه اللي بيقدمه، وميزته في سطرين يفهمهم الزائر من أول نظرة.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8h14M7 16h10"/></svg></div>
+        <h3>الخدمات والأسعار</h3>
+        <p>قائمة واضحة بالخدمات وأسعارها، عشان الزائر يقرر قبل ما يسأل.</p>
+      </div>
+      <div class="card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H8l-4 4z"/></svg></div>
+        <h3>تواصل بضغطة</h3>
+        <p>زر واحد يوصل الزائر ليك على ميسنجر، من غير أرقام ولا نماذج طويلة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="offer">
+  <div class="wrap">
+    <div class="label">العرض</div>
+    <h2>باقة واحدة بسعر واحد</h2>
+    <p class="lead">مفيش باقات متعددة ولا خيارات مربكة. سعر واحد معلن، واللي بتستلمه مكتوب بالتفصيل.</p>
+    <div class="price-box">
+      <div class="left">
+        <div class="amt">١٥٠٠<small>ج.م</small></div>
+        <div class="one">سعر ثابت للموقع بالكامل</div>
+        <div class="del">التسليم في <b>يومين عمل</b> من استلام محتوى نشاطك.</div>
+      </div>
+      <div class="right">
+        <h3>اللي بيشمله العرض</h3>
+        <ul class="inc">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>تصميم خاص بنشاطك — ألوان وترتيب على مقاس مكانك</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>دومين باسم المكان (مثال: اسم-مكانك.كوم)</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>استضافة السنة الأولى مشمولة في السعر</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>تعديلات مجانية طول الشهر الأول</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>ضبط كامل على الموبايل وسرعة تحميل عالية</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="band">
+  <div class="wrap">
+    <div class="label">نماذج شغلنا</div>
+    <h2>ثلاثة نماذج تقدر تفتحها دلوقتي</h2>
+    <p class="lead">كل نموذج لنشاط مختلف، وبتصميم مستقل تمامًا. افتح أي واحد منهم من الموبايل وشوف الشكل الحقيقي.</p>
+    <div class="work">
+      <a href="/clinic" target="_blank" rel="noopener">
+        <span class="thumb" style="background:#F5FBFD">
+          <span class="bar" style="background:#0E7490"></span>
+          <span class="blk" style="background:#E7F4F8;inset-inline-start:18px;top:46px;width:44%;height:52px"></span>
+          <span class="blk" style="background:#0E7490;opacity:.9;inset-inline-start:18px;top:110px;width:26%;height:16px"></span>
+          <span class="blk" style="background:#DFECF1;inset-inline-end:18px;top:52px;width:28%;height:74px;border-radius:50%"></span>
+        </span>
+        <span class="meta">
+          <b>عيادة</b>
+          <span>نموذج موقع لعيادة — تخصصات وأطباء ومواعيد</span>
+          <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+        </span>
+      </a>
+      <a href="/store" target="_blank" rel="noopener">
+        <span class="thumb" style="background:#FFFFFF">
+          <span class="bar" style="background:#1A237E"></span>
+          <span class="blk" style="background:#EDEFFA;inset-inline:18px;top:40px;height:34px"></span>
+          <span class="blk" style="background:#1A237E;opacity:.85;inset-inline-start:18px;top:88px;width:34%;height:38px"></span>
+          <span class="blk" style="background:#E6E8F4;inset-inline-end:18px;top:88px;width:40%;height:38px"></span>
+        </span>
+        <span class="meta">
+          <b>متجر</b>
+          <span>نموذج متجر إلكتروني — أقسام ومنتجات بأسعار</span>
+          <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+        </span>
+      </a>
+      <a href="/booking" target="_blank" rel="noopener">
+        <span class="thumb" style="background:#FBF7F1">
+          <span class="bar" style="background:#2E2A24"></span>
+          <span class="blk" style="background:#2E2A24;opacity:.85;inset-inline-start:18px;top:48px;width:56%;height:14px"></span>
+          <span class="blk" style="background:#2E2A24;opacity:.7;inset-inline-start:18px;top:70px;width:40%;height:14px"></span>
+          <span class="blk" style="background:#C9A24D;opacity:.55;inset-inline-start:18px;top:100px;width:24%;height:14px"></span>
+        </span>
+        <span class="meta">
+          <b>خدمات</b>
+          <span>نموذج صفحة خدمات — قائمة أسعار وخطوات</span>
+          <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="label">طريقة العمل</div>
+    <h2>ثلاث خطوات من أول رسالة لحد النشر</h2>
+    <div class="steps">
+      <div class="step">
+        <b>الخطوة الأولى</b>
+        <h3>تبعتلنا تفاصيل شغلك</h3>
+        <p>اسم المكان، الخدمات والأسعار، وصور لو موجودة. مش محتاج تجهّز أي حاجة معقدة — بنساعدك نرتّبها.</p>
+      </div>
+      <div class="step">
+        <b>الخطوة الثانية</b>
+        <h3>نبعتلك التصميم</h3>
+        <p>تشوف شكل الموقع قبل النشر، وتقول رأيك. التعديلات في الشهر الأول مجانية.</p>
+      </div>
+      <div class="step">
+        <b>الخطوة الثالثة</b>
+        <h3>ننشر على دومينك</h3>
+        <p>الموقع يبقى شغال على دومين باسم مكانك، وتستلمه جاهز للمشاركة مع عملائك.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>موقعك يبدأ برسالة واحدة</h2>
+    <p>ابعتلنا اسم نشاطك وإيه اللي بيقدمه، وترد عليك بكل تفاصيل الباقة والخطوات.</p>
+    <a class="btn" href="https://m.me/etlaweb" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
+      راسلنا على ميسنجر
+    </a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap row">
+    <a class="brand" href="/">
+      <span class="mk">B3</span>
+      <span class="txt"><b>Etlaweb</b><small>مواقع تعريفية</small></span>
+    </a>
+    <small>© 2026 Etlaweb — مواقع تعريفية للأنشطة التجارية</small>
+  </div>
+</footer>
+
+</body>
+</html>
