@@ -104,14 +104,15 @@ h2{font-size:33px;margin-top:12px;color:var(--ink)}
 
 /* work */
 .work{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
-.work a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:.2s}
-.work a:hover{border-color:var(--gold-soft);transform:translateY(-2px)}
+.ac-clinic{--c:#0E7490} .ac-store{--c:#1A237E} .ac-booking{--c:#6B2530} .ac-profile{--c:#3E4A2A}
+.work a{display:block;background:#fff;border:1px solid var(--line);border-top:3px solid var(--c,var(--line));border-radius:16px;overflow:hidden;transition:.2s}
+.work a:hover{border-color:var(--c,var(--gold-soft));transform:translateY(-2px)}
 .work .thumb{height:150px;position:relative;overflow:hidden;display:block;background:var(--sand)}
 .work .thumb img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
 .work .meta{padding:18px 20px 20px}
 .work .meta b{display:block;font-size:15.5px;font-weight:700}
 .work .meta span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px;font-weight:400}
-.work .meta em{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--gold);margin-top:12px}
+.work .meta em{display:inline-flex;align-items:center;gap:6px;font-style:normal;font-size:12.5px;font-weight:700;color:var(--c,var(--gold));margin-top:12px}
 .work .meta em svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 
 /* work groups */
@@ -322,9 +323,9 @@ footer small{font-size:11.5px;color:var(--faint);font-weight:600}
         </div>
       </div>
       <div class="work">
-        <a href="/clinic" target="_blank" rel="noopener">
+        <a class="ac-clinic" href="/clinic" target="_blank" rel="noopener">
           <span class="thumb" style="background:#F5FBFD">
-            <img src="/clinic.jpg" alt="لقطة من نموذج موقع العيادة" loading="lazy" decoding="async">
+            <img src="/clinic-card.svg" alt="لقطة من نموذج موقع العيادة" loading="lazy" decoding="async">
           
           </span>
           <span class="meta">
@@ -333,7 +334,7 @@ footer small{font-size:11.5px;color:var(--faint);font-weight:600}
             <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
           </span>
         </a>
-        <a href="/store" target="_blank" rel="noopener">
+        <a class="ac-store" href="/store" target="_blank" rel="noopener">
           <span class="thumb" style="background:#FFFFFF">
             <img src="/store-card.svg" alt="لقطة من نموذج المتجر الإلكتروني" loading="lazy" decoding="async">
           
@@ -344,9 +345,9 @@ footer small{font-size:11.5px;color:var(--faint);font-weight:600}
             <em>افتح النموذج <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></em>
           </span>
         </a>
-        <a href="/booking" target="_blank" rel="noopener">
+        <a class="ac-booking" href="/booking" target="_blank" rel="noopener">
           <span class="thumb" style="background:#FBF7F1">
-            <img src="/booking.jpg" alt="لقطة من نموذج صفحة الخدمات" loading="lazy" decoding="async">
+            <img src="/booking-card.svg" alt="لقطة من نموذج صفحة الخدمات" loading="lazy" decoding="async">
           
           </span>
           <span class="meta">
@@ -367,9 +368,9 @@ footer small{font-size:11.5px;color:var(--faint);font-weight:600}
         </div>
       </div>
       <div class="work work-people">
-        <a href="/profile" target="_blank" rel="noopener">
+        <a class="ac-profile" href="/profile" target="_blank" rel="noopener">
           <span class="thumb" style="background:#FBFAF6">
-            <img src="/profile.jpg" alt="لقطة من نموذج صفحة الشخص" loading="lazy" decoding="async">
+            <img src="/profile-card.svg" alt="لقطة من نموذج صفحة الشخص" loading="lazy" decoding="async">
           
           </span>
           <span class="meta">
