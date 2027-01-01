@@ -4,340 +4,484 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مكتب محاماة — نموذج صفحة تعريفية | Etlaweb</title>
-<meta name="description" content="نموذج صفحة تعريفية لمكتب محاماة: نبذة، مجالات العمل، طريقة العمل، وتواصل. نموذج تجريبي للعرض فقط من Etlaweb.">
-<meta name="theme-color" content="#0C0E12">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230C0E12'/%3E%3Cpath d='M32 14v36M20 22h24M20 22l-7 14a8 8 0 0 0 14 0zM44 22l-7 14a8 8 0 0 0 14 0z' fill='none' stroke='%23D4AF37' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="description" content="نموذج صفحة تعريفية لمكتب محاماة: نبذة عن المحامي، مجالات العمل، طريقة العمل، شهادات، وأسئلة شائعة. نموذج تجريبي للعرض فقط من Etlaweb.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Cpath d='M32 14v36M20 22h24M20 22l-7 14a8 8 0 0 0 14 0zM44 22l-7 14a8 8 0 0 0 14 0z' fill='none' stroke='%23D4AF37' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0C0E12; --bg-2:#11151B; --panel:#131820; --panel-2:#171D26;
-  --gold:#D4AF37; --gold-2:#D4AF37; --gold-soft:rgba(212,175,55,.26);
-  --ink:#F2EEE6; --muted:#9AA3B0; --muted-2:#7E8794;
-  --line:rgba(212,175,55,.22); --line-soft:rgba(255,255,255,.07);
+  --paper:#FFFFFF;
+  --navy:#0A1B33;
+  --navy-2:#132C4E;
+  --gold:#B8892F;          /* الأرقام والخطوط الرفيعة على الأبيض */
+  --gold-bright:#D4AF37;   /* داخل الشريط الكحلي فقط */
+  --ink:#0F1B2D;
+  --body:#33404F;
+  --muted:#5F6B7A;
+  --hair:rgba(15,27,45,.10);
+  --hair-strong:rgba(15,27,45,.18);
+  --gold-hair:rgba(184,137,47,.38);
 }
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  margin:0;background:var(--bg);color:var(--ink);
-  font-family:'Cairo',system-ui,Tahoma,sans-serif;font-weight:300;line-height:1.95;
-  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:var(--paper);color:var(--body);
+  font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
 }
-body::before{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  background-image:url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='140'%20height='140'%20viewBox='0%200%20140%20140'%3E%3Cg%20fill='none'%20stroke='%23D4AF37'%20stroke-opacity='.085'%20stroke-width='1'%3E%3Cpath%20d='M70%2010%2088%2052%20130%2070%2088%2088%2070%20130%2052%2088%2010%2070%2052%2052Z'/%3E%3Ccircle%20cx='70'%20cy='70'%20r='24'/%3E%3Cpath%20d='M70%2034%20106%2070%2070%20106%2034%2070Z'/%3E%3C/g%3E%3C/svg%3E");
-  background-size:140px 140px;opacity:.5;
-}
-body::after{
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
-  background:radial-gradient(1100px 620px at 78% -8%,rgba(212,175,55,.10),transparent 62%),radial-gradient(900px 500px at 8% 8%,rgba(60,80,120,.14),transparent 60%);
-}
-main,header,footer{position:relative;z-index:1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
 a{color:inherit;text-decoration:none}
-button{font-family:inherit}
-.wrap{max-width:1160px;margin:0 auto;padding:0 26px}
-.gold{color:var(--gold-2)}
-
-/* ---------- header ---------- */
-.top{position:sticky;top:0;z-index:30;background:rgba(12,14,18,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
-.top .row{display:flex;align-items:center;gap:26px;min-height:76px}
-.brand{display:flex;align-items:center;gap:13px}
-.brand .mark{width:34px;height:34px;flex:none;border:1px solid var(--gold-soft);border-radius:9px;display:grid;place-items:center;background:rgba(212,175,55,.06)}
-.brand .mark svg{width:19px;height:19px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.brand b{display:block;font-family:'Amiri',serif;font-weight:700;font-size:21px;line-height:1.3;letter-spacing:.2px}
-.brand span{display:block;font-size:10.5px;font-weight:400;color:var(--muted-2);letter-spacing:2.4px;margin-top:1px}
-.top nav{margin-inline-start:auto;display:flex;gap:26px;font-size:13px;font-weight:400;color:var(--muted)}
-.top nav a{padding:6px 0;position:relative}
-.top nav a::after{content:"";position:absolute;inset-inline:0;bottom:0;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:right;transition:.25s}
-.top nav a:hover{color:var(--ink)}
-.top nav a:hover::after{transform:scaleX(1)}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font-weight:600;font-size:14px;padding:15px 30px;border-radius:2px;transition:.22s;letter-spacing:.2px}
-.btn.gold{background:linear-gradient(180deg,#E3C767,#C9A32F);color:#12151A;box-shadow:0 10px 30px -12px rgba(212,175,55,.65)}
-.btn.gold:hover{background:linear-gradient(180deg,#EBD37E,#D4AF37);filter:brightness(1.06)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);}
-.btn.ghost:hover{border-color:var(--gold);color:var(--gold-2)}
-.btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.top .btn{padding:11px 22px;font-size:12.5px}
-
-/* ---------- hero ---------- */
-.hero{padding:96px 0 78px;position:relative}
-.chip{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-size:11px;font-weight:400;letter-spacing:2px;color:var(--gold-2);background:rgba(212,175,55,.05)}
-.chip i{width:5px;height:5px;border-radius:50%;background:var(--gold);display:block}
-.kicker{margin-top:30px;font-size:12px;font-weight:600;letter-spacing:3.4px;color:var(--muted-2)}
-.hero h1{font-family:'Amiri',serif;font-weight:700;font-size:clamp(46px,7vw,100px);line-height:1.14;letter-spacing:-.5px;margin:16px 0 0;max-width:100%}
-.hero h1 em{font-style:normal;color:var(--gold-2);position:relative;white-space:nowrap}
-.hero .lead{margin-top:26px;max-width:52ch;font-size:clamp(15px,1.35vw,17.5px);color:var(--muted);font-weight:300;line-height:2.05}
-.hero .act{margin-top:38px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.hero .rule{margin-top:56px;height:1px;background:linear-gradient(90deg,transparent,var(--line) 18%,var(--line) 82%,transparent)}
-.marks{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
-.mk{padding:0 26px;border-inline-start:1px solid var(--line-soft);display:flex;align-items:center;gap:13px}
-.mk:first-child{border:0;padding-inline-start:0}
-.mk svg{width:26px;height:26px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.95}
-.mk b{display:block;font-size:13.5px;font-weight:600;letter-spacing:.2px}
-.mk span{display:block;font-size:11.5px;color:var(--muted-2);font-weight:300}
-
-/* ---------- section frame ---------- */
-section{padding:84px 0;position:relative}
-section + section{border-top:1px solid var(--line-soft)}
-.sec{display:grid;grid-template-columns:280px 1fr;gap:64px;align-items:start}
-.sec .side{position:sticky;top:104px}
-.sec .num{font-family:'Amiri',serif;font-size:17px;color:var(--gold);letter-spacing:3px;opacity:.9}
-.sec .side h2{font-family:'Amiri',serif;font-weight:700;font-size:clamp(28px,3.2vw,40px);line-height:1.35;margin:10px 0 0}
-.sec .side .line{margin-top:18px;width:56px;height:1px;background:var(--gold);opacity:.7}
-.body p{color:var(--muted);font-size:16px;line-height:2.15;margin:0 0 20px;max-width:62ch}
-.body p:last-child{margin-bottom:0}
-.body p strong{color:var(--ink);font-weight:600}
-
-/* ---------- practice areas ---------- */
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft)}
-.card{background:var(--panel);padding:34px 30px;transition:.25s;position:relative}
-.card:hover{background:var(--panel-2)}
-.card .ic{width:34px;height:34px;margin-bottom:18px}
-.card .ic svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
-.card h3{font-family:'Amiri',serif;font-weight:700;font-size:23px;margin:0 0 8px;letter-spacing:.2px}
-.card p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.95;font-weight:300}
-
-/* ---------- steps ---------- */
-.steps{display:grid;gap:0}
-.step{display:grid;grid-template-columns:64px 1fr;gap:26px;padding:26px 0;border-bottom:1px solid var(--line-soft)}
-.step:first-child{border-top:1px solid var(--line-soft)}
-.step .n{font-family:'Amiri',serif;font-size:30px;color:var(--gold);opacity:.85;line-height:1}
-.step h3{font-family:'Amiri',serif;font-weight:700;font-size:21px;margin:0 0 6px}
-.step p{margin:0;font-size:14px;color:var(--muted);line-height:1.95;font-weight:300;max-width:58ch}
-
-/* ---------- contact ---------- */
-.contact{text-align:center;padding:96px 0 104px}
-.contact .chip{margin-bottom:26px}
-.contact h2{font-family:'Amiri',serif;font-weight:700;font-size:clamp(34px,5vw,62px);line-height:1.28;margin:0 auto;max-width:16ch}
-.contact p{margin:22px auto 0;max-width:48ch;color:var(--muted);font-size:16px;line-height:2.1}
-.contact .act{margin-top:36px;display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
-.fine{margin-top:20px;font-size:11.5px;color:var(--muted-2);letter-spacing:.2px}
-
-/* ---------- footer ---------- */
-footer{border-top:1px solid var(--line-soft);padding:26px 0}
-footer .row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--muted-2)}
-footer .brand b{font-size:17px}
-footer a.link{color:var(--gold-2);border-bottom:1px solid var(--gold-soft);padding-bottom:2px}
-
-/* ---------- modal ---------- */
-.modal{position:fixed;inset:0;background:rgba(6,8,11,.78);backdrop-filter:blur(4px);display:none;place-items:center;z-index:60;padding:20px}
-.modal.on{display:grid}
-.modal .box{background:var(--panel);border:1px solid var(--line);border-radius:4px;max-width:430px;padding:38px 32px;text-align:center;box-shadow:0 30px 80px -30px #000}
-.modal .ic{width:44px;height:44px;margin:0 auto 18px;border:1px solid var(--gold-soft);border-radius:50%;display:grid;place-items:center}
-.modal .ic svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.modal h3{font-family:'Amiri',serif;font-weight:700;font-size:24px;margin:0 0 10px}
-.modal p{font-size:13.5px;color:var(--muted);line-height:1.95;margin:0 0 24px;font-weight:300}
-
-/* ---------- responsive ---------- */
-@media (max-width:900px){
-  .sec{grid-template-columns:1fr;gap:26px}
-  .sec .side{position:static}
-  .sec .side .line{margin-top:14px}
-  .grid{grid-template-columns:1fr}
-  .marks{grid-template-columns:1fr;gap:18px}
-  .mk{border:0;padding:0}
-  .hero{padding:64px 0 56px}
-  .hero .rule{margin-top:40px}
-  .top nav{display:none}
-  .top .row{min-height:68px}
+h1,h2,h3,h4,h5{color:var(--navy);font-weight:800;line-height:1.34;letter-spacing:-.01em}
+p{max-width:70ch}
+.eyebrow{display:block;font-size:12px;font-weight:700;letter-spacing:.22em;color:var(--gold);margin-bottom:14px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 30px;font-size:15px;font-weight:700;font-family:inherit;
+  border:1px solid var(--navy);border-radius:2px;transition:.2s;
+  background:transparent;color:var(--navy);cursor:pointer;
 }
-@media (max-width:560px){
-  .wrap{padding:0 20px}
-  .top .btn{width:auto;padding:9px 16px;font-size:12px}
-  .brand b{font-size:18px;white-space:nowrap}
-  .brand > span > span{display:none}
-  .brand .mark{width:30px;height:30px}
-  .top .row{gap:12px}
-  section{padding:60px 0}
-  .hero h1{font-size:clamp(38px,11vw,52px);max-width:100%}
-  .card{padding:26px 22px}
-  .step{grid-template-columns:44px 1fr;gap:16px}
-  .contact{padding:68px 0 76px}
-  .btn{width:100%}
-  .hero .act,.contact .act{flex-direction:column;align-items:stretch}
-  footer .row{justify-content:center;text-align:center}
+.btn-solid{background:var(--navy);color:#fff}
+.btn-solid:hover{background:var(--navy-2)}
+.btn-out:hover{background:rgba(10,27,51,.04)}
+.btn-sm{padding:11px 22px;font-size:14px}
+
+/* header */
+header{background:var(--paper);border-bottom:1px solid var(--hair-strong);position:sticky;top:0;z-index:60}
+.hrow{display:flex;align-items:center;justify-content:space-between;gap:28px;height:88px}
+.brand{display:flex;align-items:center;gap:14px}
+.mark{width:42px;height:42px;border:1px solid var(--gold-hair);display:grid;place-items:center;color:var(--gold);flex:0 0 auto}
+.brand b{display:block;font-size:18px;color:var(--navy);line-height:1.25}
+.brand span{font-size:11px;color:var(--muted);letter-spacing:.14em}
+nav{display:flex;gap:32px;font-size:14.5px;font-weight:600;color:#3B4757}
+nav a{padding:6px 0;border-bottom:1px solid transparent}
+nav a:hover{border-bottom-color:var(--gold);color:var(--navy)}
+
+/* hero */
+.hero{padding:74px 0 0}
+.hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:64px;align-items:start}
+.hero h1{font-size:48px;line-height:1.42;margin-bottom:24px;letter-spacing:0}
+.hero p.lead{font-size:17.5px;max-width:48ch;margin-bottom:30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.facts-row{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;border-top:1px solid var(--hair)}
+.facts-row div{padding:18px 18px 0 0;border-left:1px solid var(--hair)}
+.facts-row div:last-child{border-left:0}
+.facts-row b{display:block;font-size:14.5px;color:var(--navy);font-weight:700}
+.facts-row span{font-size:13px;color:var(--muted)}
+
+/* doc panel */
+.doc{border:1px solid var(--hair-strong);background:var(--paper);padding:30px 30px 26px}
+.doc .dhead{display:flex;justify-content:space-between;align-items:baseline;font-size:11.5px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+.doc h4{font-size:19px;margin:16px 0 6px}
+.doc .dsub{font-size:13.5px;color:var(--muted);margin-bottom:20px}
+.doc .lines{display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
+.doc .lines span{height:1px;background:var(--hair)}
+.doc .drow{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--hair);font-size:13.5px}
+.doc .drow b{color:var(--navy);font-weight:700}
+.doc .drow span{color:var(--muted)}
+.doc .seal{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:16px;border-top:1px solid var(--gold-hair);font-size:12.5px;color:var(--gold);font-weight:700}
+.seal i{width:30px;height:30px;border:1px solid var(--gold-hair);display:grid;place-items:center;font-style:normal;flex:0 0 auto}
+
+/* sections */
+section{padding:84px 0}
+.sec-rule{border-top:1px solid var(--hair)}
+.head{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:start;margin-bottom:46px}
+.head h2{font-size:34px}
+.head p{font-size:16.5px}
+
+/* lawyer */
+.lawyer{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.bio-card{border:1px solid var(--hair-strong);background:var(--paper);padding:26px}
+.monogram{height:170px;border:1px solid var(--gold-hair);display:grid;place-items:center;background:#FCFBF8}
+.monogram b{font-size:58px;font-weight:900;color:var(--gold);line-height:1}
+.bio-name{margin-top:18px;font-size:19px}
+.bio-role{font-size:13px;color:var(--gold);font-weight:700;letter-spacing:.06em;margin-bottom:14px}
+.bio-list{list-style:none;border-top:1px solid var(--hair)}
+.bio-list li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--hair);font-size:14px}
+.bio-list li span{color:var(--muted)}
+.bio-list li b{color:var(--navy);font-weight:700}
+.bio-text p{margin-bottom:16px}
+.bio-text p.lead-p{font-size:19px;color:var(--navy);font-weight:600;line-height:1.75}
+.bio-sign{display:flex;align-items:center;gap:12px;margin-top:24px;font-size:13px;color:var(--muted)}
+.bio-sign .ln{width:44px;height:1px;background:var(--gold-hair)}
+
+/* practice rows */
+.rows{border-top:1px solid var(--hair-strong)}
+.row{display:grid;grid-template-columns:56px 1fr 1.5fr 34px;gap:26px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--hair)}
+.row .no{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:.1em}
+.row h3{font-size:20px}
+.row p{font-size:15.5px;margin:0}
+.row .go{color:var(--gold);font-size:15px}
+
+/* timeline */
+.tl{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--hair-strong)}
+.step{padding:26px 26px 0 0;border-left:1px solid var(--hair)}
+.step:last-child{border-left:0}
+.step .n{font-size:13px;font-weight:800;color:var(--gold);letter-spacing:.1em;display:block;margin-bottom:14px}
+.step h4{font-size:17.5px;margin-bottom:8px}
+.step p{font-size:14.5px;line-height:1.8;max-width:32ch}
+
+/* results */
+.table3{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hair-strong);border-bottom:1px solid var(--hair-strong)}
+.table3 > div{padding:26px 26px 26px 0;border-left:1px solid var(--hair)}
+.table3 > div:last-child{border-left:0}
+.table3 .tag{font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--gold)}
+.table3 h4{font-size:17.5px;margin:10px 0 12px}
+.table3 .kv{font-size:14.5px;margin-bottom:8px;max-width:none}
+.table3 .kv b{color:var(--navy);font-weight:700}
+
+/* navy band */
+.navy{background:var(--navy);color:#CBD6E3;padding:78px 0}
+.navy h2{color:#fff}
+.navy .eyebrow{color:var(--gold-bright)}
+.navy .head p{color:#B3C1D1}
+.voices{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(212,175,55,.35)}
+.voice{padding:28px 28px 0 0;border-left:1px solid rgba(255,255,255,.12)}
+.voice:last-child{border-left:0}
+.voice .qmark{color:var(--gold-bright);font-size:26px;line-height:1;margin-bottom:14px}
+.voice p{font-size:15.5px;line-height:1.9;color:#DCE5EF;max-width:36ch}
+.voice .who{margin-top:16px;font-size:13px;color:#A3B3C6}
+.voice .who b{color:#fff;font-weight:700;display:block;font-size:13.5px}
+.navy .foot-note{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#A3B3C6}
+
+/* faq */
+details{border-bottom:1px solid var(--hair);padding:18px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;align-items:center;font-weight:700;color:var(--navy);font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--gold);font-size:20px;font-weight:700;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:12px;font-size:15.5px;max-width:80ch}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.form{border:1px solid var(--hair-strong);background:var(--paper);padding:28px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-bottom:7px;letter-spacing:.04em}
+.inp{height:44px;border:1px solid var(--hair-strong);background:#FCFCFB;border-radius:0}
+.inp.area{height:88px}
+.form .btn{width:100%;margin-top:6px}
+.note{font-size:12.5px;color:var(--muted);margin-top:12px}
+
+/* footer */
+footer{border-top:1px solid var(--hair-strong);padding:46px 0 0;background:var(--paper)}
+.fgrid{display:grid;grid-template-columns:1.5fr .8fr .8fr;gap:40px;padding-bottom:34px}
+footer h5{font-size:14px;margin-bottom:12px}
+footer a{display:block;padding:4px 0;font-size:14px;color:#4B586A}
+footer a:hover{color:var(--navy)}
+.fbot{border-top:1px solid var(--hair);padding:16px 0 22px;display:flex;justify-content:space-between;gap:16px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,27,51,.55);display:none;place-items:center;z-index:200;padding:24px}
+.modal.on{display:grid}
+.modal .box{background:#fff;border:1px solid var(--hair-strong);max-width:440px;padding:30px;text-align:center}
+.modal .ic{width:46px;height:46px;border:1px solid var(--gold-hair);color:var(--gold);display:grid;place-items:center;margin:0 auto 16px}
+.modal .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6}
+.modal h3{font-size:20px;margin-bottom:10px}
+.modal p{font-size:14.5px;color:var(--body);margin-bottom:20px}
+.modal .btn{width:100%}
+
+@media (max-width:960px){
+  .wrap{padding:0 22px}
+  .hero{padding:44px 0 0}
+  .hero .grid{grid-template-columns:1fr;gap:36px}
+  .hero h1{font-size:32px;line-height:1.45}
+  .facts-row{grid-template-columns:1fr 1fr;margin-top:32px}
+  .facts-row div:nth-child(2n){border-left:0}
+  section{padding:56px 0}
+  .head{grid-template-columns:1fr;gap:14px;margin-bottom:32px}
+  .head h2{font-size:27px}
+  .lawyer{grid-template-columns:1fr;gap:30px}
+  .row{grid-template-columns:34px 1fr;gap:6px 16px;padding:20px 0}
+  .row p{grid-column:2}
+  .row .go{display:none}
+  .tl{grid-template-columns:1fr}
+  .step{border-left:0;border-top:1px solid var(--hair);padding:20px 0 0}
+  .step:first-child{border-top:0}
+  .table3{grid-template-columns:1fr}
+  .table3 > div{border-left:0;border-bottom:1px solid var(--hair);padding:22px 0}
+  .table3 > div:last-child{border-bottom:0}
+  .voices{grid-template-columns:1fr}
+  .voice{border-left:0;border-bottom:1px solid rgba(255,255,255,.12);padding:24px 0 20px}
+  .voice:last-child{border-bottom:0}
+  .contact{grid-template-columns:1fr;gap:32px}
+  .fgrid{grid-template-columns:1fr;gap:26px}
+  nav{display:none}
+  .hrow{height:74px}
 }
 </style>
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap row">
-    <div class="brand">
-      <span class="mark" aria-hidden="true">
-        <svg viewBox="0 0 24 24"><path d="M12 3v18M7 6h10M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/><path d="M8 21h8"/></svg>
+<header>
+  <div class="wrap hrow">
+    <a class="brand" href="#top">
+      <span class="mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v18M6 21h12M4 7h16M7 7l-3 6h6L7 7zM17 7l-3 6h6l-3-6z"/>
+        </svg>
       </span>
-      <span>
-        <b>مكتب المحاماة</b>
-        <span>محاماة واستشارات قانونية</span>
-      </span>
-    </div>
+      <span><b>مكتب المحاماة</b><span>محاماة واستشارات قانونية</span></span>
+    </a>
     <nav>
-      <a href="#about">نبذة</a>
-      <a href="#work">مجالات العمل</a>
+      <a href="#lawyer">المحامي</a>
+      <a href="#practice">مجالات العمل</a>
       <a href="#how">طريقة العمل</a>
-      <a href="#contact">تواصل</a>
+      <a href="#voices">شهادات</a>
+      <a href="#faq">أسئلة شائعة</a>
     </nav>
-    <button class="btn gold" data-demo>
-      <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
-      تواصل
-    </button>
+    <button class="btn btn-solid btn-sm" data-demo>طلب استشارة</button>
   </div>
 </header>
 
-<main>
+<main id="top">
 
 <div class="hero">
   <div class="wrap">
-    <span class="chip"><i></i> نموذج للعرض</span>
-    <div class="kicker">مكتب المحاماة — قضايا مدنية وتجارية</div>
-    <h1>الرأي القانوني<br><em>قبل</em> أي خطوة</h1>
-    <p class="lead">قراءة الأوراق، وموقف قانوني مكتوب بلغة واضحة، وخطوات معروفة التكلفة قبل البدء. مفيش وعود بنتيجة، ومفيش إجراء من غير موافقتك.</p>
-    <div class="act">
-      <button class="btn gold" data-demo>
-        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
-        ابدأ برسالة
-      </button>
-      <a class="btn ghost" href="#work">مجالات العمل</a>
-    </div>
-    <div class="rule"></div>
-    <div class="marks">
-      <div class="mk">
-        <svg viewBox="0 0 24 24"><path d="M12 3v18M7 6h10M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/><path d="M8 21h8"/></svg>
-        <span><b>ترافع أمام المحاكم</b><span>مدني وتجاري</span></span>
+    <div class="grid">
+      <div>
+        <span class="eyebrow">مكتب محاماة واستشارات قانونية</span>
+        <h1>موقف قانوني مكتوب<br>قبل أي خطوة</h1>
+        <p class="lead">نقرأ أوراقك قبل أن نتكلم. تخرج من اللقاء الأول وأنت تعرف ما لديك من مستندات، وما يحتاج إثباتًا، وما الخطوة التالية.</p>
+        <div class="cta">
+          <button class="btn btn-solid" data-demo>طلب استشارة</button>
+          <a class="btn btn-out" href="#practice">مجالات العمل</a>
+        </div>
+        <div class="facts-row">
+          <div><b>+20 سنة</b><span>في المحاماة</span></div>
+          <div><b>4 مجالات</b><span>عمل أساسية</span></div>
+          <div><b>رد خلال يوم عمل</b><span>للطلب المبدئي</span></div>
+        </div>
       </div>
-      <div class="mk">
-        <svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h6M10 16h6"/></svg>
-        <span><b>رأي قانوني مكتوب</b><span>موقف واضح وخيارات</span></span>
-      </div>
-      <div class="mk">
-        <svg viewBox="0 0 24 24"><path d="M4 15l5-5 3 3 5-6 3 3"/><path d="M4 20h16"/></svg>
-        <span><b>تسويات وتحكيم</b><span>قبل الوصول للمحكمة</span></span>
+
+      <div class="doc">
+        <div class="dhead"><span>ملف القضية</span><span>— — —</span></div>
+        <h4>قراءة الأوراق وتحديد الطريق</h4>
+        <div class="dsub">نموذج توضيحي لشكل الملف بعد اللقاء الأول</div>
+        <div class="lines"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="drow"><span>نوع الموضوع</span><b>مدني / تجاري</b></div>
+        <div class="drow"><span>المستندات المتاحة</span><b>عقود وإخطارات</b></div>
+        <div class="drow"><span>ما يحتاج إثباتًا</span><b>سند المطالبة</b></div>
+        <div class="drow"><span>الخطوة القادمة</span><b>مذكرة أولى</b></div>
+        <div class="seal"><i>✓</i> موقف مبدئي مكتوب بعد أول لقاء</div>
       </div>
     </div>
   </div>
 </div>
 
-<section id="about">
-  <div class="wrap sec">
-    <div class="side">
-      <div class="num">01</div>
-      <h2>نبذة</h2>
-      <div class="line"></div>
+<section id="lawyer" class="sec-rule" style="margin-top:76px">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">المحامي</span>
+        <h2>من يعمل على الملف</h2>
+      </div>
+      <p>الملف لا ينتقل بين أيدٍ كثيرة: تعرف من يقرأ المستندات، ومن يكتب المذكرة، ومن ستكلّمه في كل مرحلة.</p>
     </div>
-    <div class="body">
-      <p>الشغل بيبدأ بقراءة الأوراق كلها قبل أي رأي: العقد، والمراسلات، والمستندات اللي بتثبت الواقعة. بعد كده بيوصلك <strong>موقفك القانوني مكتوب</strong> بلغة واضحة، والخطوات المتاحة، وتقدير مبدئي للتكلفة والوقت قبل ما تبدأ أي إجراء.</p>
-      <p>مفيش وعود بنتيجة، ومفيش إجراء بيتاخد من غير موافقتك. كل خطوة بتتشرح قبل ما تتنفّذ، والأتعاب والخطوات بتتكتب قبل البدء، والقرار في أي خطوة ليك بعد ما تعرف الخيارات.</p>
-    </div>
-  </div>
-</section>
-
-<section id="work">
-  <div class="wrap sec">
-    <div class="side">
-      <div class="num">02</div>
-      <h2>مجالات العمل</h2>
-      <div class="line"></div>
-    </div>
-    <div class="body">
-      <div class="grid">
-        <div class="card">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 6h10M7 6l-3 6a3.5 3.5 0 0 0 6 0zM17 6l-3 6a3.5 3.5 0 0 0 6 0z"/><path d="M8 21h8"/></svg></div>
-          <h3>قضايا مدنية</h3>
-          <p>مطالبات وتعويضات، عقود بيع وإيجار، ومنازعات الجوار — من الإنذار الرسمي لحد تنفيذ الحكم.</p>
-        </div>
-        <div class="card">
-          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="1.5"/><path d="M9 7V4h6v3M3 12h18"/></svg></div>
-          <h3>قضايا تجارية وشركات</h3>
-          <p>تأسيس الشركات، عقود التوريد والشراكة، النزاعات بين الشركاء، والكمبيالات والمطالبات المالية.</p>
-        </div>
-        <div class="card">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h6M10 16h6"/></svg></div>
-          <h3>عقود ومراجعة قانونية</h3>
-          <p>صياغة أو مراجعة عقد عمل أو إيجار أو توريد، بملاحظات مكتوبة على البنود اللي فيها مخاطرة.</p>
-        </div>
-        <div class="card">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></div>
-          <h3>عقارات وإيجارات</h3>
-          <p>مراجعة عقود الإيجار، ومسائل الملكية والشهر العقاري، والنزاعات بين المالك والمستأجر.</p>
-        </div>
-        <div class="card">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 15l5-5 3 3 5-6 3 3"/><path d="M4 20h16"/></svg></div>
-          <h3>تسويات وتحكيم</h3>
-          <p>التفاوض على تسوية مكتوبة قبل التقاضي، أو تمثيل في تحكيم لما يكون الاتفاق ممكن.</p>
-        </div>
-        <div class="card">
-          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div>
-          <h3>استشارات قانونية</h3>
-          <p>مذكرة قصيرة بموقفك القانوني والخيارات المتاحة والتكلفة المتوقعة لكل خيار قبل ما تقرر.</p>
-        </div>
+    <div class="lawyer">
+      <div class="bio-card">
+        <div class="monogram"><b>م</b></div>
+        <div class="bio-name">المحامي / الاسم</div>
+        <div class="bio-role">محامٍ بالاستئناف — نموذج تجريبي</div>
+        <ul class="bio-list">
+          <li><span>سنوات الخبرة</span><b>+20</b></li>
+          <li><span>التخصص</span><b>مدني وتجاري</b></li>
+          <li><span>اللغات</span><b>العربية والإنجليزية</b></li>
+          <li><span>نوع العمل</span><b>استشارات وترافع</b></li>
+        </ul>
+      </div>
+      <div class="bio-text">
+        <p class="lead-p">بدأ العمل في القضايا المدنية والتجارية، وأكثر ما يصله اليوم ملفات وصلت بعد توقيع أو بعد إنذار.</p>
+        <p>من هنا جاء تنظيم المكتب على قاعدة واحدة: العدد المحدود من الملفات. لا يُقبل ملف جديد إلا إذا كان هناك وقت كافٍ لقراءته وكتابته، لأن الخطأ في هذه المرحلة يُصلَح لاحقًا بتكلفة أعلى.</p>
+        <p>العمل مقسّم بين استشارة مكتوبة وترافع. الاستشارة تنتهي بورقة تحدد الوضع والمخاطر والخيارات، والترافع يبدأ بعدها بقرار صاحب الملف، لا بقرار المكتب.</p>
+        <div class="bio-sign"><span class="ln"></span> نبذة تعريفية — نموذج تجريبي للعرض فقط</div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="how">
-  <div class="wrap sec">
-    <div class="side">
-      <div class="num">03</div>
-      <h2>طريقة العمل</h2>
-      <div class="line"></div>
+<section id="practice" class="sec-rule">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">مجالات العمل</span>
+        <h2>أربعة مجالات</h2>
+      </div>
+      <p>لكل مجال نطاق محدد نقبله، ومستندات يطلبها من البداية، وخطوات متوقعة قبل رفع الدعوى.</p>
     </div>
-    <div class="body">
-      <div class="steps">
-        <div class="step">
-          <div class="n">1</div>
-          <div><h3>رسالة أولى</h3><p>تبعت نوع الموضوع (مدني، تجاري، عقد، تسوية) والمستندات المتاحة عندك.</p></div>
-        </div>
-        <div class="step">
-          <div class="n">2</div>
-          <div><h3>قراءة الأوراق</h3><p>قراءة المستندات، ورد عليك بموقف مبدئي في الموضوع والخطوات المتاحة.</p></div>
-        </div>
-        <div class="step">
-          <div class="n">3</div>
-          <div><h3>اتفاق واضح</h3><p>الأتعاب والخطوات مكتوبة قبل البدء، ومفيش إجراء من غير موافقتك.</p></div>
-        </div>
-        <div class="step">
-          <div class="n">4</div>
-          <div><h3>متابعة</h3><p>تحديث عند كل إجراء، والقرار في أي خطوة ليك بعد ما تعرف الخيارات.</p></div>
-        </div>
+    <div class="rows">
+      <a class="row" href="#practice"><span class="no">01</span><h3>قضايا مدنية</h3><p>مطالبات وتعويضات، وعقود بيع وإيجار، ومنازعات الجوار — من الإنذار الرسمي حتى تنفيذ الحكم.</p><span class="go">←</span></a>
+      <a class="row" href="#practice"><span class="no">02</span><h3>قضايا تجارية وشركات</h3><p>تأسيس الشركات، وعقود التوريد والشراكة، والمنازعات بين الشركاء والمطالبات المالية.</p><span class="go">←</span></a>
+      <a class="row" href="#practice"><span class="no">03</span><h3>عقود ومراجعة قانونية</h3><p>مراجعة العقد قبل التوقيع: تعديل البنود، وبيان المخاطر، وشرحها بلغة واضحة.</p><span class="go">←</span></a>
+      <a class="row" href="#practice"><span class="no">04</span><h3>عقارات وإيجارات</h3><p>عقود البيع والإيجار، والتسجيل، والمنازعات على الملكية والقيمة الإيجارية.</p><span class="go">←</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="sec-rule">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">طريقة العمل</span>
+        <h2>أربع مراحل، مكتوبة</h2>
+      </div>
+      <p>كل مرحلة تنتهي بورقة: ما تم، وما تبقّى، وما هو مطلوب من صاحب الملف قبل المرحلة التالية.</p>
+    </div>
+    <div class="tl">
+      <div class="step"><span class="n">01</span><h4>الطلب</h4><p>وصف مكتوب للموضوع والجهة الأخرى وقائمة المستندات المتاحة.</p></div>
+      <div class="step"><span class="n">02</span><h4>الرأي المبدئي</h4><p>موقف أولي في الموضوع، وبيان ما ينقص من مستندات.</p></div>
+      <div class="step"><span class="n">03</span><h4>خطة الملف</h4><p>الخيارات المتاحة، ومدة كل خيار، وما يحتاجه من إثبات.</p></div>
+      <div class="step"><span class="n">04</span><h4>التنفيذ والمتابعة</h4><p>تقرير بعد كل جلسة أو إجراء، وميعاد الإجراء التالي.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="results" class="sec-rule">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">نماذج توضيحية</span>
+        <h2>شكل النتيجة</h2>
+      </div>
+      <p>ثلاثة أمثلة توضيحية لشكل انتهاء الملف، بلا أسماء ولا تفاصيل تعريفية.</p>
+    </div>
+    <div class="table3">
+      <div>
+        <span class="tag">تجاري</span>
+        <h4>نزاع شراكة</h4>
+        <p class="kv"><b>الوضع:</b> خلاف على الحصص والأرباح.</p>
+        <p class="kv"><b>النتيجة:</b> تسوية مكتوبة قبل الجلسة الأولى.</p>
+      </div>
+      <div>
+        <span class="tag">عقاري</span>
+        <h4>عقد إيجار</h4>
+        <p class="kv"><b>الوضع:</b> زيادة غير معلّلة في القيمة.</p>
+        <p class="kv"><b>النتيجة:</b> تعديل بنود التجديد بالتراضي.</p>
+      </div>
+      <div>
+        <span class="tag">مدني</span>
+        <h4>مطالبة مالية</h4>
+        <p class="kv"><b>الوضع:</b> مستحقات متأخرة بلا سند واضح.</p>
+        <p class="kv"><b>النتيجة:</b> حكم بالتنفيذ بعد إثبات السند.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="contact">
+<section id="voices" class="navy">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">شهادات</span>
+        <h2>ما يقوله من عمل معنا</h2>
+      </div>
+      <p>آراء توضيحية لشكل التجربة، بلا أسماء حقيقية.</p>
+    </div>
+    <div class="voices">
+      <div class="voice">
+        <div class="qmark">”</div>
+        <p>أول مرة أفهم وضع ملفي بلغة عادية، وأعرف أنا واقف فين والخطوة الجاية إيه.</p>
+        <div class="who"><b>عميل — قضية تجارية</b>نموذج توضيحي</div>
+      </div>
+      <div class="voice">
+        <div class="qmark">”</div>
+        <p>العقد كان فيه بند كلّفني قبل كده. المرة دي قرأوه قبلي وشرحوه بالورقة.</p>
+        <div class="who"><b>عميل — عقد توريد</b>نموذج توضيحي</div>
+      </div>
+      <div class="voice">
+        <div class="qmark">”</div>
+        <p>الرد كان أسرع من المتوقع، والتقرير بعد كل جلسة خلّاني مطمّن على اللي بيحصل.</p>
+        <div class="who"><b>عميلة — نزاع إيجار</b>نموذج توضيحي</div>
+      </div>
+    </div>
+    <p class="foot-note">نوضّح من البداية إن كانت الحالة خارج نطاق عمل المكتب، أو تحتاج تخصصًا آخر، أو إن كان الحل الأفضل ألا تُرفع دعوى.</p>
+  </div>
+</section>
+
+<section id="faq" class="sec-rule">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">أسئلة شائعة</span>
+        <h2>قبل أن ترسل</h2>
+      </div>
+      <p>أكثر ما يُسأل قبل أول تواصل.</p>
+    </div>
+    <details open>
+      <summary>ما الذي يجب أن يكون في الرسالة الأولى؟</summary>
+      <p>وصف مختصر للموضوع، والجهة الأخرى، وقائمة بما تحت يدك من عقود أو إخطارات أو مراسلات. لا نطلب أكثر من ذلك قبل معرفة نوع الحالة.</p>
+    </details>
+    <details>
+      <summary>هل تقبلون كل القضايا؟</summary>
+      <p>لا. يُقبل ما يستطيع المكتب إدارته بجدية، ويُوضَّح من البداية إن كانت الحالة خارج نطاق العمل أو تحتاج تخصصًا آخر.</p>
+    </details>
+    <details>
+      <summary>كم يستغرق الرد الأول؟</summary>
+      <p>يوم عمل واحد في الغالب. الحالات المستعجلة تُذكر صراحة في أول رسالة.</p>
+    </details>
+    <details>
+      <summary>هل يمكن إتمام الاستشارة عن بُعد؟</summary>
+      <p>نعم، في الحالات التي لا تحتاج حضورًا أو توقيعًا أمام جهة رسمية.</p>
+    </details>
+  </div>
+</section>
+
+<section id="contact" class="sec-rule">
   <div class="wrap contact">
-    <span class="chip"><i></i> تواصل</span>
-    <h2>ابدأ برسالة واحدة</h2>
-    <p>ابعت نوع الموضوع والمستندات المتاحة، وهيرد عليك بموقف مبدئي وموعد للكلام.</p>
-    <div class="act">
-      <button class="btn gold" data-demo>
-        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.9 9.9 0 0 1-3.3-.5L3 21l1.6-4.6A8.3 8.3 0 0 1 3.5 11.5 8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4Z"/></svg>
-        راسلنا على ميسنجر
-      </button>
+    <div>
+      <span class="eyebrow">تواصل</span>
+      <h2 style="font-size:32px;margin-bottom:16px">اكتب لنا ما حدث</h2>
+      <p style="margin-bottom:26px">سطران عن الموضوع يكفيان لمعرفة إن كان المكتب مناسبًا لحالتك، ثم نكمل بالتفاصيل.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <button class="btn btn-solid" data-demo>إرسال رسالة</button>
+        <button class="btn btn-out" data-demo>واتساب</button>
+      </div>
+      <p class="note" style="margin-top:18px">نموذج تجريبي للعرض فقط — الزر شكلي ولا يفتح أي محادثة ولا يرسل أي بيانات.</p>
     </div>
-    <div class="fine">نموذج تجريبي للعرض فقط — الزر شكلي ولا يفتح أي محادثة ولا يرسل أي بيانات.</div>
+    <div class="form">
+      <div class="field"><label>الاسم</label><div class="inp"></div></div>
+      <div class="field"><label>نوع الموضوع</label><div class="inp"></div></div>
+      <div class="field"><label>وصف قصير</label><div class="inp area"></div></div>
+      <button class="btn btn-solid" data-demo>إرسال</button>
+      <p class="note" style="text-align:center">نموذج تجريبي للعرض فقط</p>
+    </div>
   </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="wrap row">
-    <span>© 2026 Etlaweb — نموذج تجريبي للعرض فقط</span>
-    <a class="link" href="https://m.me/61598327752944?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%B5%D9%81%D8%AD%D8%A9%20%D9%85%D8%AD%D8%A7%D9%85%D9%8A%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B2%D9%8A%20%D8%AF%D9%8A" target="_blank" rel="noopener">عايز موقع زي ده؟ راسل Etlaweb</a>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h5>مكتب المحاماة</h5>
+        <p style="font-size:14px;max-width:40ch">محاماة واستشارات قانونية — قضايا مدنية وتجارية، وعقود، وعقارات. صفحة نموذجية من Etlaweb.</p>
+      </div>
+      <div>
+        <h5>الصفحات</h5>
+        <a href="#lawyer">المحامي</a>
+        <a href="#practice">مجالات العمل</a>
+        <a href="#how">طريقة العمل</a>
+        <a href="#faq">أسئلة شائعة</a>
+      </div>
+      <div>
+        <h5>ملاحظة</h5>
+        <p style="font-size:14px">هذه الصفحة نموذج تجريبي للعرض فقط، بلا بيانات تواصل حقيقية.</p>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 Etlaweb — نموذج تجريبي للعرض فقط</span>
+      <a class="link" href="https://m.me/61598327752944?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%AC%D8%A7%D9%8A%20%D9%85%D9%86%20%D9%86%D9%85%D9%88%D8%B0%D8%AC%20%D8%B5%D9%81%D8%AD%D8%A9%20%D9%85%D8%AD%D8%A7%D9%85%D9%8A%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%B5%D9%81%D8%AD%D8%A9%20%D8%B2%D9%8A%20%D8%AF%D9%8A" target="_blank" rel="noopener">عايز موقع زي ده؟ راسل Etlaweb</a>
+    </div>
   </div>
 </footer>
 
-<div class="modal" id="demoModal" role="dialog" aria-modal="true">
+<div class="modal" id="demoModal" role="dialog" aria-modal="true" aria-label="نموذج تجريبي">
   <div class="box">
     <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg></div>
     <h3>نموذج تجريبي للعرض فقط</h3>
     <p>زر التواصل هنا شكلي، ولا يفتح أي محادثة ولا يرسل أي بيانات. في الصفحة النهائية يتوصل بحسابك الحقيقي.</p>
-    <button class="btn gold" id="closeModal">تمام</button>
+    <button class="btn btn-solid" id="closeModal">تمام</button>
   </div>
 </div>
 
